@@ -1,0 +1,619 @@
+
+/* USTAWIENIA PODSTRONY */
+
+
+
+
+/* MENU */
+
+.project-nav {
+    position: fixed;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    width: calc(100% - 40px);
+    max-width: 1200px;
+
+    padding: 18px 25px;
+
+    background: rgba(20, 20, 20, 0.8);
+    backdrop-filter: blur(20px);
+
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 12px;
+
+    z-index: 1000;
+}
+
+.back-link {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    color: var(--accent);
+    text-decoration: none;
+    font-size: 13px;
+}
+
+
+/* ANIMACJA OBROTU */
+
+.project-hero {
+    position: relative;
+
+    width: 100%;
+    height: 80vh;
+
+    background: #111111;
+    overflow: hidden;
+}
+
+.project-hero video {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: contain;
+}
+
+.project-hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        transparent 75%,
+        var(--background) 100%
+    );
+
+    pointer-events: none;
+}
+
+.project-video-label {
+    position: absolute;
+    bottom: 30px;
+    left: 8%;
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    color: var(--accent);
+    font-size: 12px;
+
+    z-index: 2;
+}
+
+.video-toggle {
+    position: absolute;
+    bottom: 25px;
+    right: 8%;
+
+    width: 45px;
+    height: 45px;
+
+    display: grid;
+    place-items: center;
+
+    background: #111111;
+    color: var(--accent);
+
+    border: 1px solid color-mix(in srgb, var(--accent) 40.0%, transparent);
+    border-radius: 50%;
+
+    cursor: pointer;
+    z-index: 2;
+}
+
+
+/* GŁÓWNA ZAWARTOŚĆ */
+
+.project-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 6%;
+}
+
+.project-section {
+    padding: 70px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+.project-label {
+    color: var(--accent);
+    font-size: 11px;
+    letter-spacing: 3px;
+
+    margin-bottom: 20px;
+}
+
+.project-title {
+    font-size: clamp(36px, 6vw, 72px);
+    font-weight: normal;
+    margin-bottom: 25px;
+}
+
+.project-description {
+    max-width: 850px;
+
+    color: #b8b0a6;
+    font-size: 16px;
+    line-height: 1.9;
+
+    margin-bottom: 40px;
+}
+
+.project-section h2 {
+    font-size: clamp(28px, 4vw, 42px);
+    font-weight: normal;
+    margin-bottom: 30px;
+}
+
+.project-section h2 span {
+    color: var(--accent);
+    font-family: Georgia, serif;
+    font-style: italic;
+}
+
+
+/* PARAMETRY TECHNICZNE */
+
+.project-specs {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.spec-card {
+    background: #111111;
+    padding: 25px;
+
+    border: 1px solid rgba(255,255,255,0.07);
+    border-radius: 10px;
+}
+
+.spec-card span {
+    color: var(--accent);
+    font-size: 12px;
+}
+
+.spec-card h3 {
+    font-size: 16px;
+    font-weight: normal;
+    margin-top: 12px;
+}
+
+
+/* GALERIA RENDERÓW */
+
+.render-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.gallery-image {
+    background: #161616;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+    border-radius: 10px;
+    cursor: zoom-in;
+}
+
+.gallery-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transition: transform 0.4s;
+}
+
+.gallery-image:hover img {
+    transform: scale(1.03);
+}
+
+.gallery-large {
+    grid-column: 1 / -1;
+    aspect-ratio: 16 / 9;
+}
+
+
+/* TECHNICAL BREAKDOWN */
+
+.breakdown-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.breakdown-card {
+    background: #111111;
+
+    border: 1px solid rgba(255,255,255,0.07);
+    border-radius: 12px;
+
+    overflow: hidden;
+}
+
+.breakdown-card .gallery-image {
+    border-radius: 0;
+}
+
+.breakdown-info {
+    padding: 22px;
+}
+
+.breakdown-info h3 {
+    font-size: 18px;
+    font-weight: normal;
+    margin-bottom: 8px;
+}
+
+.breakdown-info p {
+    color: #999999;
+    font-size: 13px;
+}
+
+
+/* 3D VIEWER */
+
+.viewer-placeholder {
+    min-height: 300px;
+    aspect-ratio: 16 / 9;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 15px;
+
+    background: #111111;
+
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 12px;
+}
+
+.viewer-placeholder svg {
+    width: 60px;
+    height: 60px;
+    color: var(--accent);
+    stroke-width: 1;
+}
+
+.viewer-placeholder h3 {
+    font-weight: normal;
+}
+
+.viewer-placeholder p {
+    color: #999999;
+    font-size: 14px;
+}
+
+.viewer-placeholder span {
+    color: var(--accent);
+    font-size: 12px;
+}
+
+
+/* POWIĘKSZANIE ZDJĘĆ */
+
+.lightbox {
+    position: fixed;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    max-height: none;
+
+    margin: 0;
+    padding: 40px;
+
+    background: rgba(0,0,0,0.95);
+    border: none;
+
+    overflow: hidden;
+}
+
+.lightbox[open] {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.lightbox img {
+    max-width: 95%;
+    max-height: 85vh;
+    object-fit: contain;
+}
+
+.lightbox button {
+    position: absolute;
+    top: 20px;
+    right: 25px;
+
+    background: #222222;
+    color: #ffffff;
+
+    border: none;
+    border-radius: 50%;
+
+    width: 45px;
+    height: 45px;
+
+    cursor: pointer;
+}
+
+
+/* POWRÓT */
+
+.project-bottom {
+    padding: 40px 0 70px;
+}
+
+.project-bottom a {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+
+    color: var(--accent);
+    text-decoration: none;
+}
+
+
+/* WERSJA MOBILNA */
+
+@media (max-width: 900px) {
+
+    .project-specs {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .project-hero {
+        height: 60vh;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .render-gallery,
+    .breakdown-grid,
+    .project-specs {
+        grid-template-columns: 1fr;
+    }
+
+    .project-section {
+        padding: 45px 0;
+    }
+
+    .project-hero {
+        height: 50vh;
+    }
+
+    .project-video-label {
+        font-size: 10px;
+    }
+
+    .viewer-placeholder {
+        min-height: 250px;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .gallery-image img {
+        transition: none;
+    }
+
+    .gallery-image:hover img {
+        transform: none;
+    }
+
+}
+
+
+/* =========================================
+   INTERACTIVE 3D VIEWER
+========================================= */
+
+.model-viewer-container {
+    background: #141414;
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+
+/* GÓRNY PASEK */
+
+.viewer-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+
+    padding: 20px 25px;
+
+    border-bottom: 1px solid rgba(255,255,255,0.07);
+}
+
+.viewer-title {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 14px;
+}
+
+.viewer-title svg {
+    color: var(--accent);
+    width: 22px;
+    height: 22px;
+}
+
+.viewer-badge {
+    color: var(--accent);
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+
+/* PRZEGLĄDARKA MODELU */
+
+model-viewer {
+    display: block;
+
+    width: 100%;
+    height: 550px;
+
+    background: radial-gradient(
+        ellipse at center,
+        #343434 0%,
+        #141414 75%
+    );
+
+    --progress-bar-color: var(--accent);
+}
+
+
+/* PRZYCISKI */
+
+.viewer-controls {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+
+    padding: 20px;
+
+    border-top: 1px solid rgba(255,255,255,0.07);
+}
+
+.viewer-controls button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    background: #1c1c1c;
+    color: #b8b0a6;
+
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 8px;
+
+    padding: 12px 20px;
+
+    font-size: 12px;
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.viewer-controls button svg {
+    width: 18px;
+    height: 18px;
+}
+
+.viewer-controls button:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+}
+
+.viewer-controls button.active {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: var(--background);
+}
+
+
+/* PODPOWIEDŹ */
+
+.viewer-hint {
+    text-align: center;
+    color: #999999;
+    font-size: 12px;
+    padding: 0 15px 20px;
+}
+
+
+/* PEŁNY EKRAN */
+
+.model-viewer-container:fullscreen {
+    display: flex;
+    flex-direction: column;
+    background: #141414;
+    border-radius: 0;
+}
+
+.model-viewer-container:fullscreen model-viewer {
+    flex: 1;
+    min-height: 0;
+    height: auto;
+}
+
+
+/* WERSJA MOBILNA */
+
+@media (max-width: 600px) {
+
+    model-viewer {
+        height: 350px;
+    }
+
+    .viewer-header {
+        padding: 15px;
+    }
+
+    .viewer-controls {
+        gap: 8px;
+    }
+
+    .viewer-controls button {
+        padding: 10px 12px;
+        font-size: 11px;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .viewer-controls button {
+        transition: none;
+    }
+
+}
+
+
+/* PODSTRONY NA TELEFONACH */
+@media (max-width: 760px) {
+    .project-nav { top: 12px; width: calc(100% - 24px); padding: 10px 12px; gap: 10px; }
+    .project-nav .back-link { min-width: 0; font-size: 12px; line-height: 1.3; gap: 6px; min-height: 44px; overflow-wrap: anywhere; }
+    .project-nav .back-link svg { flex-shrink: 0; width: 17px; }
+    .project-nav .lang-btn { min-height: 36px; padding: 7px 9px; }
+    .project-hero { padding-top: 76px; min-height: 300px; }
+    .project-video-label { max-width: 70%; left: 6%; }
+    .project-description { font-size: 15px; line-height: 1.75; }
+    .spec-card { min-width: 0; overflow-wrap: anywhere; }
+    .viewer-title { min-width: 0; }
+    .viewer-title svg { flex-shrink: 0; }
+    .viewer-badge { text-align: right; }
+    .viewer-controls { padding: 12px; }
+    .viewer-controls button { min-height: 44px; }
+    .lightbox { padding: 60px 10px 15px; }
+    .lightbox img { max-width: 100%; max-height: 85svh; }
+}
+@media (max-width: 360px) {
+    .project-nav { gap: 6px; padding: 8px; }
+    .project-nav .logo { font-size: 17px; }
+    .project-nav .lang-btn { padding: 6px 7px; }
+    .viewer-header { gap: 8px; }
+    .viewer-badge { letter-spacing: 1px; }
+}
+

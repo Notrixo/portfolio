@@ -1,0 +1,122 @@
+
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Portfolio</title>
+<link href="assets/css/style.css" rel="stylesheet"/>
+<link href="assets/css/project.css" rel="stylesheet"/>
+<link href="assets/css/game.css" rel="stylesheet"/>
+<link href="assets/css/reveal.css" rel="stylesheet"/>
+<link href="assets/css/theme.css" rel="stylesheet"/>
+<link href="assets/images/logo.png" rel="icon" type="image/png"/>
+</head>
+<body class="game-page">
+<!-- MENU -->
+<div data-component="nav"></div>
+<!-- ZDJĘCIE GŁÓWNE -->
+<header class="game-hero">
+<div class="game-hero-overlay"></div>
+<div class="game-hero-content">
+<p data-i18n="gameHeroLabel">GAME PROJECT / 01</p>
+<h1></h1>
+<h2></h2>
+</div>
+</header>
+<main class="project-container">
+<!-- INFORMACJE O GRZE -->
+<section class="project-section">
+<p class="project-label" data-i18n="gameInformation">01 / PROJECT INFORMATION</p>
+<h2><span data-i18n="gameAboutTitle">About the</span> <span data-i18n="gameAboutAccent">Game</span></h2>
+<p class="project-description"></p>
+<div class="project-specs">
+<div class="spec-card">
+<span data-i18n="gameEngine">Game Engine</span>
+<h3></h3>
+</div>
+<div class="spec-card">
+<span data-i18n="gameRole">My Role</span>
+<h3></h3>
+</div>
+<div class="spec-card">
+<span data-i18n="gameType">Project Type</span>
+<h3></h3>
+</div>
+<div class="spec-card">
+<span data-i18n="gameStatus">Status</span>
+<h3></h3>
+</div>
+</div>
+</section>
+<!-- MÓJ WKŁAD W PROJEKT -->
+<section class="project-section">
+<p class="project-label" data-i18n="gameResponsibilities">02 / MY RESPONSIBILITIES</p>
+<h2><span data-i18n="gameContributionTitle">My</span> <span data-i18n="gameContributionAccent">Contribution</span></h2>
+<p class="project-description"></p>
+<div class="contribution-grid"></div>
+</section>
+<!-- ZWIASTUN GRY -->
+<section class="project-section">
+<p class="project-label" data-i18n="gameTrailerLabel">03 / GAME TRAILER</p>
+<h2><span data-i18n="gameTrailerTitle">Game</span> <span data-i18n="gameTrailerAccent">Trailer</span></h2>
+<div class="trailer-placeholder">
+<i data-lucide="play-circle"></i>
+<p data-i18n="gameTrailerSoon">Trailer coming soon</p>
+</div>
+</section>
+<!-- SCREENY Z GRY -->
+<section class="project-section">
+<p class="project-label" data-i18n="gameScreenshotsLabel">04 / GAME SCREENSHOTS</p>
+<h2><span data-i18n="gameScreenshotsTitle">Game</span> <span data-i18n="gameScreenshotsAccent">Screenshots</span></h2>
+<div class="render-gallery"></div>
+</section>
+<!-- POBIERANIE GRY -->
+<section class="project-section">
+<div class="game-download">
+<i data-lucide="gamepad-2"></i>
+<h2><span data-i18n="gamePlayTitle">Play the</span> <span data-i18n="gamePlayAccent">Game</span></h2>
+<p></p>
+<button class="game-download-btn" disabled="">
+<i data-lucide="download"></i>
+<span data-i18n="gameDownload">Download Game</span>
+</button>
+<span class="game-release-status" data-i18n="gameComingSoon">Coming soon</span>
+</div>
+</section>
+<!-- POWRÓT -->
+<div class="project-bottom">
+<a href="index.html#games">
+<i data-lucide="arrow-left"></i>
+<span data-i18n="gameBackAll">Back to all games</span>
+</a>
+</div>
+</main>
+<!-- POWIĘKSZANIE ZDJĘĆ -->
+<div data-component="footer"></div><dialog class="lightbox" id="lightbox">
+<button aria-label="Close image" id="lightbox-close">
+<i data-lucide="x"></i>
+</button>
+<img alt="Game screenshot" id="lightbox-image"/>
+</dialog>
+<!-- SKRYPTY -->
+<script src="data/translations.js"></script>
+<script src="data/project-translations.js"></script>
+<script src="data/game-translations.js"></script>
+<script src="data/projects.js"></script>
+<script src="data/games.js"></script>
+<script src="assets/js/shared.js"></script>
+<script src="assets/js/catalog.js"></script>
+<script src="assets/js/media.js"></script>
+<script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+<script>
+        if (window.lucide) {
+            lucide.createIcons();
+        }
+    </script>
+<script src="assets/js/language.js"></script>
+<script src="assets/js/project.js"></script>
+<script src="assets/js/reveal.js"></script>
+</body>
+</html>

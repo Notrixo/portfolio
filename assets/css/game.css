@@ -1,0 +1,279 @@
+
+/* =========================================
+   GAME PROJECT PAGE
+========================================= */
+
+
+
+
+/* ZDJĘCIE OTWIERAJĄCE */
+
+.game-hero {
+    position: relative;
+
+    min-height: 80vh;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: #161616;
+
+    
+
+    background-size: cover;
+    background-position: center;
+
+    text-align: center;
+    padding: 120px 25px;
+
+    overflow: hidden;
+}
+
+.game-hero-overlay {
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        to bottom,
+        rgba(8,8,8,0.2),
+        rgba(8,8,8,0.5),
+        var(--background)
+    );
+}
+
+.game-hero-content {
+    position: relative;
+    z-index: 2;
+}
+
+.game-hero-content p {
+    color: var(--accent);
+    font-size: 12px;
+    letter-spacing: 4px;
+    margin-bottom: 25px;
+}
+
+.game-hero-content h1 {
+    font-size: clamp(42px, 8vw, 100px);
+    font-weight: normal;
+    margin-bottom: 20px;
+}
+
+.game-hero-content h2 {
+    color: var(--accent);
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: clamp(18px, 3vw, 30px);
+    font-weight: normal;
+}
+
+
+/* MÓJ WKŁAD W PROJEKT */
+
+.contribution-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.contribution-card {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    padding: 25px;
+
+    background: #111111;
+
+    border: 1px solid rgba(255,255,255,0.07);
+    border-radius: 12px;
+
+    transition: 0.3s;
+}
+
+.contribution-card svg {
+    width: 28px;
+    height: 28px;
+    color: var(--accent);
+    flex-shrink: 0;
+    stroke-width: 1.5;
+}
+
+.contribution-card h3 {
+    font-size: 16px;
+    font-weight: normal;
+}
+
+.contribution-card:hover {
+    background: #171411;
+    border-color: var(--accent);
+    transform: translateY(-4px);
+}
+
+
+/* ZWIASTUN */
+
+.trailer-placeholder {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+
+    background: #111111;
+
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 12px;
+}
+
+.trailer-placeholder svg {
+    width: 65px;
+    height: 65px;
+
+    color: var(--accent);
+    stroke-width: 1;
+}
+
+.trailer-placeholder p {
+    color: #999999;
+    font-size: 14px;
+}
+
+
+/* PANEL POBIERANIA GRY */
+
+.game-download {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    text-align: center;
+
+    background: #111111;
+
+    border: 1px solid color-mix(in srgb, var(--accent) 30%, transparent);
+    border-radius: 12px;
+
+    padding: 65px 25px;
+}
+
+.game-download > svg {
+    width: 55px;
+    height: 55px;
+
+    color: var(--accent);
+    stroke-width: 1.5;
+
+    margin-bottom: 25px;
+}
+
+.game-download h2 {
+    margin-bottom: 15px;
+}
+
+.game-download p {
+    color: #999999;
+    font-size: 14px;
+}
+
+.game-download-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    margin-top: 30px;
+    padding: 16px 35px;
+
+    background: var(--accent);
+    color: var(--background);
+
+    border: none;
+    border-radius: 30px;
+
+    font-size: 13px;
+    font-weight: bold;
+    text-transform: uppercase;
+    text-decoration: none;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.game-download-btn svg {
+    width: 18px;
+    height: 18px;
+}
+
+.game-download-btn:hover {
+    background: #efd0ab;
+}
+
+.game-download-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.game-release-status {
+    color: #999999;
+    font-size: 12px;
+    margin-top: 20px;
+}
+
+
+/* WERSJA MOBILNA */
+
+@media (max-width: 1000px) {
+
+    .contribution-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .game-hero {
+        min-height: 65vh;
+    }
+
+    .contribution-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .game-download {
+        padding: 40px 20px;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .contribution-card,
+    .game-download-btn {
+        transition: none;
+    }
+
+    .contribution-card:hover {
+        transform: none;
+    }
+
+}
+
+
+/* GRY - DODATKOWE USTAWIENIA MOBILNE */
+@media (max-width: 760px) {
+    .game-hero { min-height: 65svh; padding: 110px 18px 65px; }
+    .game-hero-content { min-width: 0; max-width: 100%; overflow-wrap: anywhere; }
+    .game-hero-content h1 { font-size: clamp(32px, 10vw, 64px); }
+    .game-hero-content p { letter-spacing: 2px; }
+    .contribution-card { min-width: 0; padding: 20px; gap: 14px; }
+    .contribution-card h3 { overflow-wrap: anywhere; }
+    .game-download-btn { max-width: 100%; padding: 14px 20px; min-height: 44px; }
+    .trailer-placeholder { gap: 12px; }
+    .trailer-placeholder svg { width: 44px; height: 44px; }
+}

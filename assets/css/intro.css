@@ -1,0 +1,21 @@
+/* FROM SKETCH TO ART */
+#portfolio-intro {position:fixed;inset:0;z-index:99999;background:var(--background);display:grid;place-items:center;opacity:1;transition:opacity 1.5s cubic-bezier(.4,0,.2,1);overflow:hidden;}
+#portfolio-intro.is-finished {opacity:0;pointer-events:none;}
+#portfolio-intro svg {width:min(68vw,340px,65vh);height:auto;overflow:visible;transform-origin:center;transition:transform 1.5s ease-in-out,filter 1.5s ease-in-out,opacity 1.5s ease-in-out;}
+#portfolio-intro .intro-guides {opacity:0;transform-origin:center;animation:intro-guides 4s ease both;}
+#portfolio-intro .intro-outline {fill:none;stroke:var(--accent);stroke-width:1;stroke-dasharray:1;stroke-dashoffset:1;animation:intro-draw 2s .5s ease both,intro-outline-out .6s 3.2s ease forwards;}
+#portfolio-intro .intro-fill {opacity:0;animation:intro-fill .9s 2.5s ease both;}
+#portfolio-intro .intro-ring {opacity:0;animation:intro-fill 1s 2.4s ease both;}
+#portfolio-intro .intro-skip {position:absolute;bottom:max(24px,env(safe-area-inset-bottom));right:24px;padding:12px 20px;border:1px solid color-mix(in srgb, var(--accent) 40.0%, transparent);border-radius:30px;background:#111;color:var(--accent);font:13px Arial,sans-serif;cursor:pointer;}
+#portfolio-intro .intro-skip:focus-visible {outline:2px solid var(--accent);outline-offset:4px;}
+@keyframes intro-guides {0%{opacity:0;transform:scale(.8)} 25%,65%{opacity:.42;transform:scale(1)} 100%{opacity:0;transform:scale(1)}}
+@keyframes intro-draw {to{stroke-dashoffset:0}}
+@keyframes intro-outline-out {to{opacity:0}}
+@keyframes intro-fill {to{opacity:1}}
+html.intro-active,html.intro-active body {overflow:hidden;}
+@media(prefers-reduced-motion:reduce){#portfolio-intro{display:none;}}
+
+/* PŁYNNE ODSŁONIĘCIE STRONY */
+#portfolio-intro.is-finished svg {transform:scale(1.25);filter:blur(8px);opacity:0;}
+#portfolio-intro .intro-skip {transition:opacity .4s ease;}
+#portfolio-intro.is-finished .intro-skip {opacity:0;}

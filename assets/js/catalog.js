@@ -1,0 +1,139 @@
+// Jeden katalog danych dla galerii i podstron. Uruchamiany przed language.js.
+(() => {
+    const $ = (s, r = document) => r.querySelector(s);
+    const node = (tag, cls) => { const n = document.createElement(tag); if (cls)
+        n.className = cls; return n; };
+    let serial = 0;
+    function text(n, v, k) { if (!n)
+        return; delete n.dataset.i18n; if (v && typeof v === 'object') {
+        k = 'catalog_' + (++serial);
+        translations.en[k] = v.en || v.pl || '';
+        translations.pl[k] = v.pl || v.en || '';
+    } if (k) {
+        n.dataset.i18n = k;
+        n.textContent = translations.en[k] || '';
+    }
+    else
+        n.textContent = v ?? ''; }
+    Object.assign(translations.en, { catalogSoon: 'Project details coming soon', catalogMissing: 'Image coming soon', catalogDemo: 'Temporary demonstration video and model (not my artwork).', catalogNotFound: 'Project not found' });
+    Object.assign(translations.pl, { catalogSoon: 'Szczegóły projektu wkrótce', catalogMissing: 'Grafika wkrótce', catalogDemo: 'Tymczasowy film i model testowy (nie są moimi pracami).', catalogNotFound: 'Nie znaleziono projektu' });
+    function img(src, alt) { const n = node('img'); if (src)
+        n.src = src; n.alt = alt; n.loading = 'lazy'; n.decoding = 'async'; return n; }
+    function icon(name) { const n = node('i'); n.dataset.lucide = name; return n; }
+    const nameOf = d => translations.en[d.nameKey] || d.name?.en || d.name || '';
+    function cards(items, kind, grid) { if (!grid)
+        return; for (const [id, d] of Object.entries(items)) {
+        const game = kind === 'game', p = game ? 'game' : 'work', a = node('a', p + '-card');
+        a.href = kind + '.html?id=' + encodeURIComponent(id);
+        if (!game)
+            a.dataset.category = d.category;
+        const cover = node('div', p + '-image');
+        cover.append(img(d.cover, nameOf(d)));
+        const info = node('div', p + '-info'), title = node('h3');
+        text(title, d.name, d.nameKey);
+        if (game)
+            info.append(title);
+        else {
+            const group = node('div'), desc = node('p');
+            text(desc, d.card, d.cardKey);
+            group.append(title, desc);
+            info.append(group);
+        }
+        info.append(icon('arrow-up-right'));
+        a.append(cover, info);
+        grid.append(a);
+    } }
+    cards(projects, 'project', $('.works-grid'));
+    cards(games, 'game', $('.games-grid'));
+    const isGame = document.body.classList.contains('game-page');
+    if (!isGame && !document.body.classList.contains('project-page'))
+        return;
+    const id = new URLSearchParams(location.search).get('id') || (isGame ? 'before-she-left' : 'vintage-telephone'), items = isGame ? games : projects, d = Object.hasOwn(items, id) ? items[id] : null, name = d ? nameOf(d) : 'Project';
+    text($('title'), { en: name + ' | Portfolio', pl: (translations.pl[d?.nameKey] || d?.name?.pl || name) + ' | Portfolio' });
+    if (!d || !d.ready) {
+        $('header').hidden = true;
+        const main = $('main'), back = $('.project-bottom'), section = node('section', 'project-section'), h = node('h1', 'project-title'), p = node('p', 'project-description');
+        if (d)
+            text(h, d.name, d.nameKey);
+        else
+            text(h, '', 'catalogNotFound');
+        text(p, '', 'catalogSoon');
+        section.append(h, p);
+        main.replaceChildren(section, back);
+        return;
+    }
+    function specs(values) { document.querySelectorAll('.spec-card h3').forEach((n, i) => text(n, ...values[i])); }
+    function gallery(list) { const grid = $('.render-gallery'); for (const [i, src] of (list || []).entries()) {
+        const div = node('div', 'gallery-image' + (i === 0 ? ' gallery-large' : ''));
+        div.append(img(src, name + ' – ' + (i + 1)));
+        grid.append(div);
+    } if (!list?.length)
+        grid.closest('section').hidden = true; }
+    if (!isGame) {
+        text($('.project-title'), d.name, d.nameKey);
+        text($('.project-description'), d.description, d.descriptionKey);
+        specs([[d.software], [d.categoryLabel, d.categoryKey], [d.triangles || '', d.triangles ? null : 'projectToBeAdded'], [d.textureResolution || '', d.textureResolution ? null : 'projectToBeAdded']]);
+        const v = $('#turntable-video');
+        if (d.video) {
+            v.poster = d.cover || '';
+            $('source', v).src = d.video;
+            v.load();
+        }
+        else
+            $('.project-hero').hidden = true;
+        if (d.model)
+            $('#project-model').setAttribute('src', d.model);
+        else
+            $('#model-container').closest('section').hidden = true;
+        if (d.demoMedia) {
+            const p = node('p', 'demo-notice');
+            text(p, '', 'catalogDemo');
+            $('main').prepend(p);
+        }
+        gallery(d.renders);
+        const breakdown = [['wireframe', 'projectWireframe', 'projectWireframeDescription'], ['clay', 'projectClay', 'projectClayDescription'], ['uv', 'skillUV', 'projectUVDescription'], ['textures', 'projectTextureMaps', 'projectTextureMapsDescription']];
+        for (const [key, title, desc] of breakdown) {
+            if (!d.breakdown?.[key])
+                continue;
+            const a = node('article', 'breakdown-card'), pic = node('div', 'gallery-image'), info = node('div', 'breakdown-info'), h = node('h3'), p = node('p');
+            pic.append(img(d.breakdown[key], translations.en[title]));
+            text(h, '', title);
+            text(p, '', desc);
+            info.append(h, p);
+            a.append(pic, info);
+            $('.breakdown-grid').append(a);
+        }
+        if (!$('.breakdown-grid').children.length)
+            $('.breakdown-grid').closest('section').hidden = true;
+    }
+    else {
+        text($('.game-hero h1'), d.name, d.nameKey);
+        text($('.game-hero h2'), d.genre, d.genreKey);
+        $('.game-hero').style.backgroundImage = d.cover ? 'url(' + JSON.stringify(d.cover) + ')' : '';
+        text($('.project-section .project-description'), d.description, d.descriptionKey);
+        text(document.querySelectorAll('.project-description')[1], d.contributionDescription, d.contributionKey);
+        specs([[d.engine], [d.role, d.roleKey], [d.type, d.typeKey], [d.status, d.statusKey]]);
+        for (const c of d.contributions || []) {
+            const item = node('div', 'contribution-card'), h = node('h3');
+            text(h, c.name, c.key);
+            item.append(icon(c.icon || 'box'), h);
+            $('.contribution-grid').append(item);
+        }
+        gallery(d.screenshots);
+        text($('.game-download p'), d.platform);
+        if (d.trailer) {
+            const v = node('video', 'game-trailer');
+            v.controls = true;
+            v.preload = 'metadata';
+            v.src = d.trailer;
+            $('.trailer-placeholder').replaceWith(v);
+        }
+        if (d.download) {
+            const b = $('.game-download-btn'), a = node('a', b.className);
+            a.href = d.download;
+            a.append(...b.childNodes);
+            b.replaceWith(a);
+            $('.game-release-status').hidden = true;
+        }
+    }
+})();

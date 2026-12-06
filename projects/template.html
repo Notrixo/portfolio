@@ -1,0 +1,380 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title data-i18n="customProjectPageTitle">Project Name | Portfolio</title>
+
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/project.css">
+    <link rel="stylesheet" href="assets/css/reveal.css">
+
+    <script type="module"
+    src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.4.0/model-viewer.min.js">
+</script>
+</head>
+
+<body class="project-page">
+
+
+    <!-- MENU PODSTRONY -->
+
+    <nav class="project-nav">
+
+        <a href="../index.html" class="logo">NF.</a>
+
+        <a href="../index.html#work" class="back-link">
+            <i data-lucide="arrow-left"></i>
+            <span data-i18n="projectBackPortfolio">Back to portfolio</span>
+        </a>
+
+        <div class="language-switch">
+            <button type="button" class="lang-btn" data-lang="pl">PL</button>
+            <button type="button" class="lang-btn active" data-lang="en">EN</button>
+        </div>
+    </nav>
+
+
+    <!-- ANIMACJA OBROTU MODELU: hero.mp4 to film testowy, podmień ścieżkę -->
+
+    <header class="project-hero">
+
+        <video id="turntable-video"
+               autoplay
+               muted
+               loop
+               playsinline
+               poster="../assets/images/projects/project-name/cover.webp">
+
+            <source src="../assets/videos/hero.mp4"
+                    type="video/mp4">
+
+        </video>
+
+        <div class="project-video-label">
+            <i data-lucide="rotate-3d"></i>
+            <span data-i18n="projectTurntableLabel">360° Turntable Animation</span>
+        </div>
+
+        <button id="video-toggle"
+                class="video-toggle"
+                aria-label="Pause animation">
+
+            <i data-lucide="pause"></i>
+
+        </button>
+
+    </header>
+
+
+    <main class="project-container">
+
+
+        <!-- 01 INFORMACJE O PROJEKCIE -->
+
+        <section class="project-section">
+
+            <p class="project-label" data-i18n="projectInformation">
+                01 / PROJECT INFORMATION
+            </p>
+
+            <h1 class="project-title" data-i18n="customProjectName">
+                Project Name
+            </h1>
+
+            <p class="project-description" data-i18n="customProjectDescription">
+                Write your project description here.
+            </p>
+
+            <div class="project-specs">
+
+                <div class="spec-card">
+                    <span data-i18n="projectSoftware">Software</span>
+                    <h3>Blender, Substance Painter</h3>
+                </div>
+
+                <div class="spec-card">
+                    <span data-i18n="projectCategory">Category</span>
+                    <h3 data-i18n="customProjectCategory">Project category</h3>
+                </div>
+
+                <div class="spec-card">
+                    <span data-i18n="projectTriangles">Triangles</span>
+                    <h3 data-i18n="projectToBeAdded">To be added</h3>
+                </div>
+
+                <div class="spec-card">
+                    <span data-i18n="projectTextureResolution">Texture Resolution</span>
+                    <h3 data-i18n="projectToBeAdded">To be added</h3>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- 02 RENDERY -->
+
+        <section class="project-section">
+
+            <p class="project-label" data-i18n="projectFinalResult">
+                02 / FINAL RESULT
+            </p>
+
+            <h2><span data-i18n="renderTitle">Render</span> <span data-i18n="renderAccent">Gallery</span></h2>
+
+            <div class="render-gallery">
+
+                <div class="gallery-image gallery-large">
+
+                    <img src="../assets/images/projects/project-name/render-01.webp"
+                         alt="Main render"
+                         loading="lazy">
+
+                </div>
+
+                <div class="gallery-image">
+
+                    <img src="../assets/images/projects/project-name/render-02.webp"
+                         alt="Second render"
+                         loading="lazy">
+
+                </div>
+
+                <div class="gallery-image">
+
+                    <img src="../assets/images/projects/project-name/render-03.webp"
+                         alt="Third render"
+                         loading="lazy">
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- 03 TECHNICAL BREAKDOWN -->
+
+        <section class="project-section">
+
+            <p class="project-label" data-i18n="projectBehindModel">
+                03 / BEHIND THE MODEL
+            </p>
+
+            <h2><span data-i18n="breakdownTitle">Technical</span> <span data-i18n="breakdownAccent">Breakdown</span></h2>
+
+            <div class="breakdown-grid">
+
+                <article class="breakdown-card">
+
+                    <div class="gallery-image">
+
+                        <img src="../assets/images/projects/project-name/wireframe.webp"
+                             alt="Wireframe"
+                             loading="lazy">
+
+                    </div>
+
+                    <div class="breakdown-info">
+                        <h3 data-i18n="projectWireframe">Wireframe</h3>
+                        <p data-i18n="projectWireframeDescription">Model topology and geometry.</p>
+                    </div>
+
+                </article>
+
+                <article class="breakdown-card">
+
+                    <div class="gallery-image">
+
+                        <img src="../assets/images/projects/project-name/clay.webp"
+                             alt="Clay render"
+                             loading="lazy">
+
+                    </div>
+
+                    <div class="breakdown-info">
+                        <h3 data-i18n="projectClay">Clay Render</h3>
+                        <p data-i18n="projectClayDescription">Untextured 3D model.</p>
+                    </div>
+
+                </article>
+
+                <article class="breakdown-card">
+
+                    <div class="gallery-image">
+
+                        <img src="../assets/images/projects/project-name/uv.webp"
+                             alt="UV Mapping"
+                             loading="lazy">
+
+                    </div>
+
+                    <div class="breakdown-info">
+                        <h3 data-i18n="skillUV">UV Mapping</h3>
+                        <p data-i18n="projectUVDescription">UV layout and texture space.</p>
+                    </div>
+
+                </article>
+
+                <article class="breakdown-card">
+
+                    <div class="gallery-image">
+
+                        <img src="../assets/images/projects/project-name/textures.webp"
+                             alt="Texture Maps"
+                             loading="lazy">
+
+                    </div>
+
+                    <div class="breakdown-info">
+                        <h3 data-i18n="projectTextureMaps">Texture Maps</h3>
+                        <p data-i18n="projectTextureMapsDescription">PBR materials and textures.</p>
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- 04 INTERAKTYWNY MODEL -->
+
+        <section class="project-section">
+
+            <p class="project-label" data-i18n="projectExploreModel">
+                04 / EXPLORE THE MODEL
+            </p>
+
+            <h2><span data-i18n="viewerTitle">Interactive</span> <span data-i18n="viewerAccent">3D Viewer</span></h2>
+
+           
+<div class="model-viewer-container"
+     id="model-container">
+
+    <div class="viewer-header">
+
+        <div class="viewer-title">
+            <i data-lucide="box"></i>
+            <span data-i18n="projectInteractiveModel">Interactive 3D Model</span>
+        </div>
+
+        <span class="viewer-badge" data-i18n="project360View">
+            360° VIEW
+        </span>
+
+    </div>
+
+    <!-- Model testowy astronauty: podmień src na własny plik GLB -->
+    <model-viewer
+        id="project-model"
+        src="https://modelviewer.dev/shared-assets/models/Astronaut.glb"
+        alt="Interactive 3D model"
+        camera-controls
+        touch-action="pan-y"
+        shadow-intensity="1"
+        exposure="1"
+        environment-image="neutral"
+        loading="lazy"
+        interaction-prompt="none">
+
+    </model-viewer>
+
+    <div class="viewer-controls">
+
+        <button id="rotate-model">
+            <i data-lucide="rotate-3d"></i>
+            <span data-i18n="projectRotate">Auto Rotate</span>
+        </button>
+
+        <button id="reset-model">
+            <i data-lucide="refresh-cw"></i>
+            <span data-i18n="projectReset">Reset View</span>
+        </button>
+
+        <button id="fullscreen-model">
+            <i data-lucide="maximize"></i>
+            <span data-i18n="projectFullscreen">Fullscreen</span>
+        </button>
+
+    </div>
+
+    <div class="viewer-hint" data-i18n="projectViewerHint">
+        Drag to rotate · Scroll to zoom
+    </div>
+
+</div>
+
+
+        </section>
+
+
+        <!-- POWRÓT DO PORTFOLIO -->
+
+        <div class="project-bottom">
+
+            <a href="../index.html#work">
+                <i data-lucide="arrow-left"></i>
+                <span data-i18n="projectBackAll">Back to all projects</span>
+            </a>
+
+        </div>
+
+    </main>
+
+
+    <!-- POWIĘKSZANIE ZDJĘĆ -->
+
+    <dialog id="lightbox" class="lightbox">
+
+        <button id="lightbox-close"
+                aria-label="Close image">
+
+            <i data-lucide="x"></i>
+
+        </button>
+
+        <img id="lightbox-image" alt="Project preview">
+
+    </dialog>
+
+
+    <!-- SKRYPTY -->
+
+    <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+
+    <script>
+        if (window.lucide) {
+            lucide.createIcons();
+        }
+    </script>
+
+    <script src="../data/translations.js"></script>
+    <script src="../data/project-translations.js"></script>
+    <!-- EDYTUJ TE TŁUMACZENIA DLA KAŻDEGO NOWEGO PROJEKTU -->
+    <script>
+        Object.assign(translations.en, {
+            customProjectPageTitle: "Project Name | Portfolio",
+            customProjectName: "Project Name",
+            customProjectDescription: "Write your project description here.",
+            customProjectCategory: "Project category"
+        });
+        Object.assign(translations.pl, {
+            customProjectPageTitle: "Nazwa projektu | Portfolio",
+            customProjectName: "Nazwa projektu",
+            customProjectDescription: "Wpisz tutaj opis projektu.",
+            customProjectCategory: "Kategoria projektu"
+        });
+    </script>
+    <script src="../assets/js/language.js"></script>
+    <script src="../assets/js/project.js"></script>
+    <script src="assets/js/reveal.js"></script>
+
+</body>
+</html>
