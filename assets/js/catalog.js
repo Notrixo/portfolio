@@ -96,10 +96,34 @@
             if (!d.breakdown?.[key])
                 continue;
             const a = node('article', 'breakdown-card'), pic = node('div', 'gallery-image'), info = node('div', 'breakdown-info'), h = node('h3'), p = node('p');
-            pic.append(img(d.breakdown[key], translations.en[title]));
+            const preview = img(d.breakdown[key], translations.en[title]);
+            pic.append(preview);
             text(h, '', title);
             text(p, '', desc);
             info.append(h, p);
+            // Every map is displayed from the original material set, never merged or re-unwrapped.
+            if ((key === 'uv' || key === 'textures') && d.materials?.length) {
+                text(p, key === 'uv'
+                    ? {en:'Original UV coordinates, organized by material. No new seams or unwrap.',pl:'Oryginalny układ UV, osobno dla każdego materiału. Bez ponownego rozkładania.'}
+                    : {en:'Original texture exports, including their original padding. Packed mask channels are shown separately when present.',pl:'Oryginalne eksporty tekstur, wraz z ich paddingiem. Kanały MaskMap pokazano również osobno.'});
+                const field = node('label', 'material-picker'), label = node('span'), select = node('select', 'material-select');
+                text(label, {en:'Material', pl:'Materiał'});
+                field.append(label, select);
+                for (const [i, material] of d.materials.entries()) {
+                    const option = node('option'); option.value = String(i);
+                    text(option, material.name); select.append(option);
+                }
+                const show = () => {
+                    const material = d.materials[Number(select.value)];
+                    if (!material?.[key]) return;
+                    preview.src = material[key];
+                    const lang = document.documentElement.lang === 'pl' ? 'pl' : 'en';
+                    preview.alt = `${translations[lang][title] || title} · ${material.name[lang]}`;
+                };
+                select.addEventListener('change', show);
+                info.append(field);
+                show();
+            }
             a.append(pic, info);
             $('.breakdown-grid').append(a);
         }

@@ -617,3 +617,9 @@ model-viewer {
     .viewer-badge { letter-spacing: 1px; }
 }
 
+
+/* Material-aware technical boards; keep the original four-card layout. */
+.material-picker {display:flex;flex-direction:column;gap:8px;margin-top:16px;color:#c5c6ca;font-size:13px;font-weight:500;}
+.material-select {display:block;width:100%;max-width:100%;padding:11px 12px;color:#f0f0f2;border:1px solid rgba(207,164,120,.35);background:#191c22;border-radius:6px;font:inherit;cursor:pointer;}
+.material-select:focus-visible {outline:2px solid #cfa478;outline-offset:3px;}
+.material-select option {background:#191c22;color:#f0f0f2;}
