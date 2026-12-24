@@ -129,7 +129,7 @@ const projects = {
     },
     "magic-forest": {
         "category": "environments",
-        "cover": "assets/images/projects/magic-forest/cover.webp",
+        "cover": "assets/images/projects/magic-forest/cover.webp?v=241225n",
         "ready": true,
         "name": {
             "en": "Magical Forest Diorama",
@@ -154,9 +154,9 @@ const projects = {
         "model": "",
         "demoMedia": false,
         "renders": [
-            "assets/images/projects/magic-forest/render-1.webp",
-            "assets/images/projects/magic-forest/render-2.webp",
-            "assets/images/projects/magic-forest/render-3.webp"
+            "assets/images/projects/magic-forest/render-1.webp?v=241225n",
+            "assets/images/projects/magic-forest/render-2.webp?v=241225n",
+            "assets/images/projects/magic-forest/render-3.webp?v=241225n"
         ],
         "breakdown": {
             "wireframe": "assets/images/projects/magic-forest/wireframe.webp",
@@ -391,7 +391,7 @@ const projects = {
     },
     "flying-dutchman-sword": {
         "category": "props",
-        "cover": "assets/images/projects/flying-dutchman-sword/cover.webp?v=241225b",
+        "cover": "assets/images/projects/flying-dutchman-sword/cover.webp?v=241225n",
         "ready": true,
         "name": {
             "en": "Flying Dutchman's Sword",
