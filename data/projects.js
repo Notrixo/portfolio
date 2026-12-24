@@ -61,17 +61,67 @@ const projects = {
             "pl": "Modelowanie 3D"
         }
     },
-    "turntable": {
-        "category": "animations",
-        "cover": "assets/images/projects/animation.webp",
-        "ready": false,
+    "carriage": {
+        "category": "vehicles",
+        "cover": "assets/images/projects/carriage/cover.webp",
+        "ready": true,
         "name": {
-            "en": "Turntable Animation",
-            "pl": "Animacja obrotowa"
+            "en": "Horse-Drawn Carriage",
+            "pl": "Karoca"
         },
         "card": {
-            "en": "3D Animation",
-            "pl": "Animacja 3D"
+            "en": "Vehicle · PBR Texturing",
+            "pl": "Pojazd · Teksturowanie PBR"
+        },
+        "software": "Blender, Substance Painter",
+        "categoryLabel": {
+            "en": "Historical Vehicle",
+            "pl": "Pojazd historyczny"
+        },
+        "triangles": "25,271",
+        "textureResolution": "3 × 2K",
+        "description": {
+            "en": "A historical horse-drawn carriage with a wooden cabin, spoked wheels and metal fittings. The asset uses three 2K PBR texture sets for the cabin, wheels and accessories, and metal parts. The presentation includes close-ups, a 360° turntable and a technical breakdown of the original geometry, UV layout and materials.",
+            "pl": "Model historycznej karocy z drewnianą kabiną, kołami szprychowymi i metalowymi okuciami. Model wykorzystuje trzy zestawy tekstur PBR w rozdzielczości 2K: dla kabiny, kół i dodatków oraz elementów metalowych. Prezentacja obejmuje zbliżenia detali, animację obrotową 360° oraz analizę oryginalnej siatki, map UV i materiałów."
+        },
+        "video": "assets/videos/carriage/turntable.mp4",
+        "model": "",
+        "demoMedia": false,
+        "renders": [
+            "assets/images/projects/carriage/hero.webp",
+            "assets/images/projects/carriage/reverse.webp",
+            "assets/images/projects/carriage/side.webp",
+            "assets/images/projects/carriage/top.webp",
+            "assets/images/projects/carriage/cabin-detail.webp",
+            "assets/images/projects/carriage/wheel-detail.webp"
+        ],
+        "breakdown": {
+            "wireframe": "assets/images/projects/carriage/wireframe.webp",
+            "clay": "assets/images/projects/carriage/clay.webp",
+            "uv": "assets/images/projects/carriage/uv.webp",
+            "textures": [
+                {
+                    "src": "assets/images/projects/carriage/pbr-body.webp",
+                    "title": {
+                        "en": "PBR • Carriage Body",
+                        "pl": "PBR • Kabina karocy"
+                    }
+                },
+                {
+                    "src": "assets/images/projects/carriage/pbr-wheels.webp",
+                    "title": {
+                        "en": "PBR • Wheels & Accessories",
+                        "pl": "PBR • Koła i dodatki"
+                    }
+                },
+                {
+                    "src": "assets/images/projects/carriage/pbr-metal.webp",
+                    "title": {
+                        "en": "PBR • Metal Parts",
+                        "pl": "PBR • Elementy metalowe"
+                    }
+                }
+            ]
         }
     }
 };

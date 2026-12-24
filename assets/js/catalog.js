@@ -48,7 +48,7 @@
     const isGame = document.body.classList.contains('game-page');
     if (!isGame && !document.body.classList.contains('project-page'))
         return;
-    const id = new URLSearchParams(location.search).get('id') || (isGame ? 'before-she-left' : 'vintage-telephone'), items = isGame ? games : projects, d = Object.hasOwn(items, id) ? items[id] : null, name = d ? nameOf(d) : 'Project';
+    const requestedId = new URLSearchParams(location.search).get('id') || (isGame ? 'before-she-left' : 'vintage-telephone'), id = !isGame && requestedId === 'turntable' ? 'carriage' : requestedId, items = isGame ? games : projects, d = Object.hasOwn(items, id) ? items[id] : null, name = d ? nameOf(d) : 'Project';
     text($('title'), { en: name + ' | Portfolio', pl: (translations.pl[d?.nameKey] || d?.name?.pl || name) + ' | Portfolio' });
     if (!d || !d.ready) {
         $('header').hidden = true;
@@ -95,13 +95,18 @@
         for (const [key, title, desc] of breakdown) {
             if (!d.breakdown?.[key])
                 continue;
-            const a = node('article', 'breakdown-card'), pic = node('div', 'gallery-image'), info = node('div', 'breakdown-info'), h = node('h3'), p = node('p');
-            pic.append(img(d.breakdown[key], translations.en[title]));
-            text(h, '', title);
-            text(p, '', desc);
-            info.append(h, p);
-            a.append(pic, info);
-            $('.breakdown-grid').append(a);
+            const entries = Array.isArray(d.breakdown[key]) ? d.breakdown[key] : [d.breakdown[key]];
+            for (const entry of entries) {
+                const { src, title: customTitle } = typeof entry === 'string' ? { src: entry } : entry;
+                if (!src) continue;
+                const a = node('article', 'breakdown-card'), pic = node('div', 'gallery-image'), info = node('div', 'breakdown-info'), h = node('h3'), p = node('p');
+                pic.append(img(src, customTitle?.en || translations.en[title]));
+                text(h, customTitle || '', customTitle ? null : title);
+                text(p, '', desc);
+                info.append(h, p);
+                a.append(pic, info);
+                $('.breakdown-grid').append(a);
+            }
         }
         if (!$('.breakdown-grid').children.length)
             $('.breakdown-grid').closest('section').hidden = true;
