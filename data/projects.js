@@ -34,7 +34,6 @@ const projects = {
         "breakdown": {
             "wireframe": "assets/images/projects/pirate-ship/wireframe.webp",
             "clay": "assets/images/projects/pirate-ship/clay.webp",
-            "uv": "assets/images/projects/pirate-ship/materials/01-uv.webp",
             "textures": "assets/images/projects/pirate-ship/materials/01-maps.webp"
         },
         "materials": [
@@ -44,7 +43,6 @@ const projects = {
                     "en": "Wood"
                 },
                 "source": "M_zwykłe drewno",
-                "uv": "assets/images/projects/pirate-ship/materials/01-uv.webp",
                 "textures": "assets/images/projects/pirate-ship/materials/01-maps.webp"
             },
             {
@@ -53,7 +51,6 @@ const projects = {
                     "en": "Metal"
                 },
                 "source": "M_metal",
-                "uv": "assets/images/projects/pirate-ship/materials/02-uv.webp",
                 "textures": "assets/images/projects/pirate-ship/materials/02-maps.webp"
             },
             {
@@ -62,7 +59,6 @@ const projects = {
                     "en": "Planks and posts"
                 },
                 "source": "M-deski słupy",
-                "uv": "assets/images/projects/pirate-ship/materials/03-uv.webp",
                 "textures": "assets/images/projects/pirate-ship/materials/03-maps.webp"
             },
             {
@@ -71,7 +67,6 @@ const projects = {
                     "en": "Deck planks"
                 },
                 "source": "M_deski podłogowe",
-                "uv": "assets/images/projects/pirate-ship/materials/04-uv.webp",
                 "textures": "assets/images/projects/pirate-ship/materials/04-maps.webp"
             },
             {
@@ -80,7 +75,6 @@ const projects = {
                     "en": "Lantern metal"
                 },
                 "source": "metal lampa",
-                "uv": "assets/images/projects/pirate-ship/materials/05-uv.webp",
                 "textures": "assets/images/projects/pirate-ship/materials/05-maps.webp"
             },
             {
@@ -89,7 +83,6 @@ const projects = {
                     "en": "Glass"
                 },
                 "source": "szkło",
-                "uv": "assets/images/projects/pirate-ship/materials/06-uv.webp",
                 "textures": "assets/images/projects/pirate-ship/materials/06-maps.webp"
             },
             {
@@ -98,7 +91,6 @@ const projects = {
                     "en": "Skull"
                 },
                 "source": "czaszka",
-                "uv": "assets/images/projects/pirate-ship/materials/07-uv.webp",
                 "textures": "assets/images/projects/pirate-ship/materials/07-maps.webp"
             },
             {
@@ -107,7 +99,6 @@ const projects = {
                     "en": "Teeth"
                 },
                 "source": "zęby",
-                "uv": "assets/images/projects/pirate-ship/materials/08-uv.webp",
                 "textures": "assets/images/projects/pirate-ship/materials/08-maps.webp"
             },
             {
@@ -116,7 +107,6 @@ const projects = {
                     "en": "Sails / fabric"
                 },
                 "source": "M_materiał",
-                "uv": "assets/images/projects/pirate-ship/materials/09-uv.webp",
                 "textures": "assets/images/projects/pirate-ship/materials/09-maps.webp"
             },
             {
@@ -125,7 +115,6 @@ const projects = {
                     "en": "Ropes"
                 },
                 "source": "M_lina",
-                "uv": "assets/images/projects/pirate-ship/materials/10-uv.webp",
                 "textures": "assets/images/projects/pirate-ship/materials/10-maps.webp"
             },
             {
@@ -134,7 +123,6 @@ const projects = {
                     "en": "Black wood"
                 },
                 "source": "M_Drewno CZARNE",
-                "uv": "assets/images/projects/pirate-ship/materials/11-uv.webp",
                 "textures": "assets/images/projects/pirate-ship/materials/11-maps.webp"
             }
         ]
@@ -173,7 +161,6 @@ const projects = {
         "breakdown": {
             "wireframe": "assets/images/projects/magic-forest/wireframe.webp",
             "clay": "assets/images/projects/magic-forest/clay.webp",
-            "uv": "assets/images/projects/magic-forest/materials/01-uv.webp",
             "textures": "assets/images/projects/magic-forest/materials/01-maps.webp"
         },
         "materials": [
@@ -183,7 +170,6 @@ const projects = {
                     "en": "Rock"
                 },
                 "source": "M_Skała.001",
-                "uv": "assets/images/projects/magic-forest/materials/01-uv.webp",
                 "textures": "assets/images/projects/magic-forest/materials/01-maps.webp"
             },
             {
@@ -192,7 +178,6 @@ const projects = {
                     "en": "Leaves and branches"
                 },
                 "source": "M_Galąść.001",
-                "uv": "assets/images/projects/magic-forest/materials/02-uv.webp",
                 "textures": "assets/images/projects/magic-forest/materials/02-maps.webp"
             },
             {
@@ -201,7 +186,6 @@ const projects = {
                     "en": "Tree trunks"
                 },
                 "source": "M_PieńDrzewa.001",
-                "uv": "assets/images/projects/magic-forest/materials/03-uv.webp",
                 "textures": "assets/images/projects/magic-forest/materials/03-maps.webp"
             },
             {
@@ -210,7 +194,6 @@ const projects = {
                     "en": "Wall"
                 },
                 "source": "M_ściana.001",
-                "uv": "assets/images/projects/magic-forest/materials/04-uv.webp",
                 "textures": "assets/images/projects/magic-forest/materials/04-maps.webp"
             },
             {
@@ -219,7 +202,6 @@ const projects = {
                     "en": "Planks"
                 },
                 "source": "M_Deski.001",
-                "uv": "assets/images/projects/magic-forest/materials/05-uv.webp",
                 "textures": "assets/images/projects/magic-forest/materials/05-maps.webp"
             },
             {
@@ -228,7 +210,6 @@ const projects = {
                     "en": "Roof tiles"
                 },
                 "source": "M_Dachówka.001",
-                "uv": "assets/images/projects/magic-forest/materials/06-uv.webp",
                 "textures": "assets/images/projects/magic-forest/materials/06-maps.webp"
             },
             {
@@ -237,7 +218,6 @@ const projects = {
                     "en": "Stairs"
                 },
                 "source": "M_Schody.001",
-                "uv": "assets/images/projects/magic-forest/materials/07-uv.webp",
                 "textures": "assets/images/projects/magic-forest/materials/07-maps.webp"
             },
             {
@@ -246,7 +226,6 @@ const projects = {
                     "en": "Concrete floor"
                 },
                 "source": "M_BetonowaPosadzka.001",
-                "uv": "assets/images/projects/magic-forest/materials/08-uv.webp",
                 "textures": "assets/images/projects/magic-forest/materials/08-maps.webp"
             },
             {
@@ -255,7 +234,6 @@ const projects = {
                     "en": "Door frame and handle"
                 },
                 "source": "F_framugaDrzwi i Nawisy oraz klamka.001",
-                "uv": "assets/images/projects/magic-forest/materials/09-uv.webp",
                 "textures": "assets/images/projects/magic-forest/materials/09-maps.webp"
             },
             {
@@ -264,7 +242,6 @@ const projects = {
                     "en": "Door"
                 },
                 "source": "F_Drzwi.001",
-                "uv": "assets/images/projects/magic-forest/materials/10-uv.webp",
                 "textures": "assets/images/projects/magic-forest/materials/10-maps.webp"
             },
             {
@@ -273,7 +250,6 @@ const projects = {
                     "en": "Deck chair frame"
                 },
                 "source": "M_obudowaLeżalpwa.001",
-                "uv": "assets/images/projects/magic-forest/materials/11-uv.webp",
                 "textures": "assets/images/projects/magic-forest/materials/11-maps.webp"
             },
             {
@@ -282,7 +258,6 @@ const projects = {
                     "en": "Deck chair fabric"
                 },
                 "source": "M_Materiał)Leżakowy.001",
-                "uv": "assets/images/projects/magic-forest/materials/12-uv.webp",
                 "textures": "assets/images/projects/magic-forest/materials/12-maps.webp"
             },
             {
@@ -291,7 +266,6 @@ const projects = {
                     "en": "Smooth wood"
                 },
                 "source": "M_Drewno_Wygładzone.001",
-                "uv": "assets/images/projects/magic-forest/materials/13-uv.webp",
                 "textures": "assets/images/projects/magic-forest/materials/13-maps.webp"
             },
             {
@@ -300,7 +274,6 @@ const projects = {
                     "en": "Straw"
                 },
                 "source": "M_Słoma.001",
-                "uv": "assets/images/projects/magic-forest/materials/14-uv.webp",
                 "textures": "assets/images/projects/magic-forest/materials/14-maps.webp"
             },
             {
@@ -309,7 +282,6 @@ const projects = {
                     "en": "Water"
                 },
                 "source": "M_woda.001",
-                "uv": "assets/images/projects/magic-forest/materials/15-uv.webp",
                 "textures": "assets/images/projects/magic-forest/materials/15-maps.webp"
             },
             {
@@ -318,7 +290,6 @@ const projects = {
                     "en": "Soil"
                 },
                 "source": "M_Gleba.001",
-                "uv": "assets/images/projects/magic-forest/materials/16-uv.webp",
                 "textures": "assets/images/projects/magic-forest/materials/16-maps.webp"
             },
             {
@@ -327,7 +298,6 @@ const projects = {
                     "en": "Bridge wood"
                 },
                 "source": "M_Most Drewno.001",
-                "uv": "assets/images/projects/magic-forest/materials/17-uv.webp",
                 "textures": "assets/images/projects/magic-forest/materials/17-maps.webp"
             },
             {
@@ -336,7 +306,6 @@ const projects = {
                     "en": "Bridge stone"
                 },
                 "source": "M_Most Kamień.001",
-                "uv": "assets/images/projects/magic-forest/materials/18-uv.webp",
                 "textures": "assets/images/projects/magic-forest/materials/18-maps.webp"
             },
             {
@@ -345,7 +314,6 @@ const projects = {
                     "en": "Silver metal"
                 },
                 "source": "M_Metal(srebro).001",
-                "uv": "assets/images/projects/magic-forest/materials/19-uv.webp",
                 "textures": "assets/images/projects/magic-forest/materials/19-maps.webp"
             },
             {
@@ -354,14 +322,13 @@ const projects = {
                     "en": "Glass"
                 },
                 "source": "M_Szkło.001",
-                "uv": "assets/images/projects/magic-forest/materials/20-uv.webp",
                 "textures": "assets/images/projects/magic-forest/materials/20-maps.webp"
             }
         ]
     },
     "carriage": {
         "category": "vehicles",
-        "cover": "assets/images/projects/carriage/cover.webp",
+        "cover": "assets/images/projects/carriage/cover.webp?v=241225b",
         "ready": true,
         "name": {
             "en": "Horse-Drawn Carriage",
@@ -379,8 +346,8 @@ const projects = {
         "triangles": "25,271",
         "textureResolution": "3 × 2K",
         "description": {
-            "en": "A historical horse-drawn carriage with a wooden cabin, spoked wheels and metal fittings. The asset uses three 2K PBR texture sets for the cabin, wheels and accessories, and metal parts. The presentation includes three full-model views, a 360° turntable and a technical breakdown of the original geometry, UV layout and materials. Cover background: photographic HDRI Dark Autumn Forest by Dimitrios Savva and Greg Zaal (Poly Haven, CC0).",
-            "pl": "Model historycznej karocy z drewnianą kabiną, kołami szprychowymi i metalowymi okuciami. Model wykorzystuje trzy zestawy tekstur PBR w rozdzielczości 2K: dla kabiny, kół i dodatków oraz elementów metalowych. Prezentacja obejmuje trzy ujęcia całego modelu, animację obrotową 360° oraz analizę oryginalnej siatki, map UV i materiałów. Tło okładki: fotograficzne HDRI Dark Autumn Forest autorstwa Dimitriosa Savvy i Grega Zaala (Poly Haven, CC0)."
+            "en": "A historical horse-drawn carriage with a wooden cabin, spoked wheels and metal fittings. The asset uses three 2K PBR texture sets for the cabin, wheels and accessories, and metal parts. The presentation includes three full-model views, a 360° turntable and a technical breakdown of the original geometry and materials. Cover: a separate historical street environment rendered in Blender, using CC0 Poly Haven environment textures.",
+            "pl": "Model historycznej karocy z drewnianą kabiną, kołami szprychowymi i metalowymi okuciami. Model wykorzystuje trzy zestawy tekstur PBR w rozdzielczości 2K: dla kabiny, kół i dodatków oraz elementów metalowych. Prezentacja obejmuje trzy ujęcia całego modelu, animację obrotową 360° oraz analizę oryginalnej siatki i materiałów. Okładka: osobna scena prezentacyjna historycznej ulicy wyrenderowana w Blenderze; materiały otoczenia Poly Haven (CC0)."
         },
         "video": "assets/videos/carriage/turntable.mp4",
         "model": "",
@@ -393,7 +360,6 @@ const projects = {
         "breakdown": {
             "wireframe": "assets/images/projects/carriage/wireframe.webp",
             "clay": "assets/images/projects/carriage/clay.webp",
-            "uv": "assets/images/projects/carriage/materials/01-uv.webp",
             "textures": "assets/images/projects/carriage/materials/01-maps.webp"
         },
         "materials": [
@@ -403,7 +369,6 @@ const projects = {
                     "en": "Cabin"
                 },
                 "source": "M_Karoca",
-                "uv": "assets/images/projects/carriage/materials/01-uv.webp",
                 "textures": "assets/images/projects/carriage/materials/01-maps.webp"
             },
             {
@@ -412,7 +377,6 @@ const projects = {
                     "en": "Metal"
                 },
                 "source": "M_metal",
-                "uv": "assets/images/projects/carriage/materials/02-uv.webp",
                 "textures": "assets/images/projects/carriage/materials/02-maps.webp"
             },
             {
@@ -421,14 +385,13 @@ const projects = {
                     "en": "Wheels and accessories"
                 },
                 "source": "M_koła i dodatki",
-                "uv": "assets/images/projects/carriage/materials/03-uv.webp",
                 "textures": "assets/images/projects/carriage/materials/03-maps.webp"
             }
         ]
     },
     "flying-dutchman-sword": {
         "category": "props",
-        "cover": "assets/images/projects/flying-dutchman-sword/cover.webp",
+        "cover": "assets/images/projects/flying-dutchman-sword/cover.webp?v=241225b",
         "ready": true,
         "name": {
             "en": "Flying Dutchman's Sword",
@@ -446,21 +409,20 @@ const projects = {
         "triangles": "16,536",
         "textureResolution": "4 × 2K",
         "description": {
-            "en": "A stylized pirate-fantasy sword with a curved silhouette, an ornamental guard, skull motifs and decorative elements. The project explores complex hard-surface forms and stylized PBR materials, using four authored 2K texture sets. The renders present the complete digital model from different angles alongside its original topology, UV layout and materials.",
-            "pl": "Stylizowany miecz w klimacie pirackiego fantasy, z zakrzywioną sylwetką, zdobioną rękojeścią, motywami czaszek i elementami dekoracyjnymi. Projekt pokazuje modelowanie złożonych kształtów hard surface i stylizowane materiały PBR z czterech zestawów tekstur 2K. Rendery przedstawiają cały model cyfrowy z różnych stron oraz jego oryginalną siatkę, mapy UV i materiały."
+            "en": "A stylized pirate-fantasy sword with a curved silhouette, an ornamental guard, skull motifs and decorative elements. The project explores complex hard-surface forms and stylized PBR materials, using four authored 2K texture sets. The renders present the complete digital model from different angles alongside its original topology and materials. Cover: a separate pirate-themed presentation scene rendered in Blender, using CC0 Poly Haven environment textures.",
+            "pl": "Stylizowany miecz w klimacie pirackiego fantasy, z zakrzywioną sylwetką, zdobioną rękojeścią, motywami czaszek i elementami dekoracyjnymi. Projekt pokazuje modelowanie złożonych kształtów hard surface i stylizowane materiały PBR z czterech zestawów tekstur 2K. Rendery przedstawiają cały model cyfrowy z różnych stron oraz jego oryginalną siatkę i materiały. Okładka: osobna piracka scena prezentacyjna wyrenderowana w Blenderze; materiały otoczenia Poly Haven (CC0)."
         },
-        "video": "assets/videos/flying-dutchman-sword/turntable.mp4",
+        "video": "assets/videos/flying-dutchman-sword/turntable.mp4?v=241225b",
         "model": "",
         "demoMedia": false,
         "renders": [
-            "assets/images/projects/flying-dutchman-sword/render-1.webp",
-            "assets/images/projects/flying-dutchman-sword/render-2.webp",
-            "assets/images/projects/flying-dutchman-sword/render-3.webp"
+            "assets/images/projects/flying-dutchman-sword/render-1.webp?v=241225b",
+            "assets/images/projects/flying-dutchman-sword/render-2.webp?v=241225b",
+            "assets/images/projects/flying-dutchman-sword/render-3.webp?v=241225b"
         ],
         "breakdown": {
-            "wireframe": "assets/images/projects/flying-dutchman-sword/wireframe.webp",
-            "clay": "assets/images/projects/flying-dutchman-sword/clay.webp",
-            "uv": "assets/images/projects/flying-dutchman-sword/materials/01-uv.webp",
+            "wireframe": "assets/images/projects/flying-dutchman-sword/wireframe.webp?v=241225b",
+            "clay": "assets/images/projects/flying-dutchman-sword/clay.webp?v=241225b",
             "textures": "assets/images/projects/flying-dutchman-sword/materials/01-maps.webp"
         },
         "materials": [
@@ -470,7 +432,6 @@ const projects = {
                     "en": "Hilt"
                 },
                 "source": "M_rękojeść",
-                "uv": "assets/images/projects/flying-dutchman-sword/materials/01-uv.webp",
                 "textures": "assets/images/projects/flying-dutchman-sword/materials/01-maps.webp"
             },
             {
@@ -479,7 +440,6 @@ const projects = {
                     "en": "Blade"
                 },
                 "source": "M_ostrze",
-                "uv": "assets/images/projects/flying-dutchman-sword/materials/02-uv.webp",
                 "textures": "assets/images/projects/flying-dutchman-sword/materials/02-maps.webp"
             },
             {
@@ -488,7 +448,6 @@ const projects = {
                     "en": "Decorative gems"
                 },
                 "source": "M_kamyszki diamenty",
-                "uv": "assets/images/projects/flying-dutchman-sword/materials/03-uv.webp",
                 "textures": "assets/images/projects/flying-dutchman-sword/materials/03-maps.webp"
             },
             {
@@ -497,7 +456,6 @@ const projects = {
                     "en": "Skulls"
                 },
                 "source": "M_czaszki",
-                "uv": "assets/images/projects/flying-dutchman-sword/materials/04-uv.webp",
                 "textures": "assets/images/projects/flying-dutchman-sword/materials/04-maps.webp"
             }
         ]
@@ -521,7 +479,6 @@ const projects = {
         "breakdown": {
             "wireframe": "assets/images/projects/telephone/wireframe.webp",
             "clay": "assets/images/projects/telephone/clay.webp",
-            "uv": "assets/images/projects/telephone/uv.webp",
             "textures": "assets/images/projects/telephone/textures.webp"
         },
         "name": {

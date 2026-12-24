@@ -91,21 +91,19 @@
             $('main').prepend(p);
         }
         gallery(d.renders);
-        const breakdown = [['wireframe', 'projectWireframe', 'projectWireframeDescription'], ['clay', 'projectClay', 'projectClayDescription'], ['uv', 'skillUV', 'projectUVDescription'], ['textures', 'projectTextureMaps', 'projectTextureMapsDescription']];
+        const breakdown = [['wireframe', 'projectWireframe', 'projectWireframeDescription'], ['clay', 'projectClay', 'projectClayDescription'], ['textures', 'projectTextureMaps', 'projectTextureMapsDescription']];
         for (const [key, title, desc] of breakdown) {
             if (!d.breakdown?.[key])
                 continue;
-            const a = node('article', 'breakdown-card'), pic = node('div', 'gallery-image'), info = node('div', 'breakdown-info'), h = node('h3'), p = node('p');
+            const a = node('article', 'breakdown-card' + (key === 'textures' ? ' breakdown-card--textures' : '')), pic = node('div', 'gallery-image'), info = node('div', 'breakdown-info'), h = node('h3'), p = node('p');
             const preview = img(d.breakdown[key], translations.en[title]);
             pic.append(preview);
             text(h, '', title);
             text(p, '', desc);
             info.append(h, p);
             // Every map is displayed from the original material set, never merged or re-unwrapped.
-            if ((key === 'uv' || key === 'textures') && d.materials?.length) {
-                text(p, key === 'uv'
-                    ? {en:'Original UV coordinates, organized by material. No new seams or unwrap.',pl:'Oryginalny układ UV, osobno dla każdego materiału. Bez ponownego rozkładania.'}
-                    : {en:'Original texture exports, including their original padding. Packed mask channels are shown separately when present.',pl:'Oryginalne eksporty tekstur, wraz z ich paddingiem. Kanały MaskMap pokazano również osobno.'});
+            if (key === 'textures' && d.materials?.length) {
+                text(p, {en:'Original texture exports, including their original padding. Packed mask channels are shown separately when present.',pl:'Oryginalne eksporty tekstur, wraz z ich paddingiem. Kanały MaskMap pokazano również osobno.'});
                 const field = node('label', 'material-picker'), label = node('span'), select = node('select', 'material-select');
                 text(label, {en:'Material', pl:'Materiał'});
                 field.append(label, select);

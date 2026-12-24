@@ -623,3 +623,8 @@ model-viewer {
 .material-select {display:block;width:100%;max-width:100%;padding:11px 12px;color:#f0f0f2;border:1px solid rgba(207,164,120,.35);background:#191c22;border-radius:6px;font:inherit;cursor:pointer;}
 .material-select:focus-visible {outline:2px solid #cfa478;outline-offset:3px;}
 .material-select option {background:#191c22;color:#f0f0f2;}
+
+/* With UV sheets removed, keep PBR maps readable in a full-width card. */
+.breakdown-card--textures {grid-column:1 / -1;}
+.breakdown-card--textures .gallery-image {aspect-ratio:16 / 9;max-height:650px;}
+@media (max-width: 700px) { .breakdown-card--textures .gallery-image {aspect-ratio:4 / 3;} }
