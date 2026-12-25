@@ -81,10 +81,36 @@
         }
         else
             $('.project-hero').hidden = true;
-        if (d.model)
+        const viewer = $('#model-container');
+        if (/^[0-9a-f]{32}$/.test(d.sketchfab?.uid || '')) {
+            // Real model from the artist's Sketchfab profile; load it only on demand.
+            const frame = node('iframe', 'sketchfab-frame');
+            frame.title = name + ' — Sketchfab 3D Viewer';
+            frame.src = 'https://sketchfab.com/models/' + d.sketchfab.uid + '/embed?ui_theme=dark';
+            frame.loading = 'lazy';
+            frame.allow = 'autoplay; fullscreen; xr-spatial-tracking';
+            frame.allowFullscreen = true;
+            frame.referrerPolicy = 'strict-origin-when-cross-origin';
+            frame.style.cssText = 'display:block;width:100%;height:clamp(340px,55vw,550px);border:0;background:#141414;';
+            $('#project-model').replaceWith(frame);
+            $('.viewer-controls', viewer).remove();
+            const hint = $('.viewer-hint', viewer);
+            hint.removeAttribute('data-i18n');
+            hint.replaceChildren();
+            hint.style.paddingTop = '15px';
+            const help = node('span'), a = node('a');
+            text(help, {en:'Drag to rotate · Scroll or pinch to zoom',pl:'Przeciągnij, aby obracać · Przewiń lub zbliż palce, aby przybliżyć'});
+            text(a, {en:'Open on Sketchfab ↗',pl:'Otwórz na Sketchfabie ↗'});
+            a.href = d.sketchfab.url;
+            a.target = '_blank';
+            a.rel = 'noopener noreferrer';
+            a.style.cssText = 'display:block;margin-top:8px;color:var(--accent);';
+            hint.append(help, a);
+        } else if (d.model) {
             $('#project-model').setAttribute('src', d.model);
-        else
-            $('#model-container').closest('section').hidden = true;
+        } else {
+            viewer.closest('section').hidden = true;
+        }
         if (d.demoMedia) {
             const p = node('p', 'demo-notice');
             text(p, '', 'catalogDemo');

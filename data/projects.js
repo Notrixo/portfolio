@@ -1,6 +1,7 @@
 // Dane modeli 3D. Zrealizowane prace pojawiają się w głównej galerii.
 const projects = {
     "pirate-ship": {
+        "sketchfab": { "uid": "76eb84e2bf774d94a76a5802a2bacf40", "url": "https://sketchfab.com/3d-models/pirates-ship-76eb84e2bf774d94a76a5802a2bacf40" },
         "category": "vehicles",
         "cover": "assets/images/projects/pirate-ship/cover.webp",
         "ready": true,
@@ -128,6 +129,7 @@ const projects = {
         ]
     },
     "magic-forest": {
+        "sketchfab": { "uid": "100f55692c96440ba08371e6bd85eaa7", "url": "https://sketchfab.com/3d-models/magical-forest-diorama-100f55692c96440ba08371e6bd85eaa7" },
         "category": "environments",
         "cover": "assets/images/projects/magic-forest/cover.webp?v=241225n",
         "ready": true,
@@ -327,6 +329,7 @@ const projects = {
         ]
     },
     "carriage": {
+        "sketchfab": { "uid": "e9deb56c05e8450f8d3f220374303e26", "url": "https://sketchfab.com/3d-models/historical-carriage-e9deb56c05e8450f8d3f220374303e26" },
         "category": "vehicles",
         "cover": "assets/images/projects/carriage/cover.webp?v=241225b",
         "ready": true,
@@ -390,6 +393,7 @@ const projects = {
         ]
     },
     "flying-dutchman-sword": {
+        "sketchfab": { "uid": "be7a7c60febf4f7497f21ee6b031b015", "url": "https://sketchfab.com/3d-models/pirate-sword-with-skull-be7a7c60febf4f7497f21ee6b031b015" },
         "category": "props",
         "cover": "assets/images/projects/flying-dutchman-sword/cover.webp?v=241225n",
         "ready": true,
