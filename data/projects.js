@@ -416,7 +416,7 @@ const projects = {
             "en": "A stylized pirate-fantasy sword with a curved silhouette, an ornamental guard, skull motifs and decorative elements. The project explores complex hard-surface forms and stylized PBR materials, using four authored 2K texture sets. The renders present the complete digital model from different angles alongside its original topology and materials. Cover: a separate pirate-themed presentation scene rendered in Blender, using CC0 Poly Haven environment textures.",
             "pl": "Stylizowany miecz w klimacie pirackiego fantasy, z zakrzywioną sylwetką, zdobioną rękojeścią, motywami czaszek i elementami dekoracyjnymi. Projekt pokazuje modelowanie złożonych kształtów hard surface i stylizowane materiały PBR z czterech zestawów tekstur 2K. Rendery przedstawiają cały model cyfrowy z różnych stron oraz jego oryginalną siatkę i materiały. Okładka: osobna piracka scena prezentacyjna wyrenderowana w Blenderze; materiały otoczenia Poly Haven (CC0)."
         },
-        "video": "assets/videos/flying-dutchman-sword/turntable.mp4?v=241225b",
+        "video": "assets/videos/flying-dutchman-sword/turntable.mp4?v=261226g",
         "model": "",
         "demoMedia": false,
         "renders": [
