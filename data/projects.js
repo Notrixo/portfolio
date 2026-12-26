@@ -513,6 +513,143 @@ const projects = {
     }
 };
 
+Object.assign(projects, {
+    "sci-fi-pistol": {
+        "category": "props",
+        "cover": "assets/images/projects/sci-fi-pistol/render-2.webp",
+        "ready": true,
+        "name": {
+            "en": "Sci-Fi Pistol Prop",
+            "pl": "Pistolet sci-fi"
+        },
+        "card": {
+            "en": "Props · PBR Texturing",
+            "pl": "Rekwizyty · Teksturowanie PBR"
+        },
+        "software": "Blender, Substance Painter",
+        "categoryLabel": {
+            "en": "Digital prop",
+            "pl": "Rekwizyt cyfrowy"
+        },
+        "triangles": "2,248",
+        "textureResolution": "1 × 2K",
+        "description": {
+            "pl": "Stylizowany rekwizyt science fiction wykonany na zajęcia grafiki 3D. Projekt łączy prostą, czytelną sylwetkę z kontrastem jasnych i ciemnych powierzchni oraz detalami uzyskanymi w teksturach PBR. Prezentacja pokazuje oryginalną pracę z kilku stron i jej cyfrową siatkę.",
+            "en": "A stylized science-fiction prop created for a 3D graphics class. The project combines a clear silhouette with contrasting light and dark surfaces and details authored through PBR textures. The presentation shows the original digital artwork from several angles and its exterior mesh."
+        },
+        "video": "",
+        "model": "",
+        "demoMedia": false,
+        "renders": [
+            "assets/images/projects/sci-fi-pistol/render-1.webp",
+            "assets/images/projects/sci-fi-pistol/render-2.webp",
+            "assets/images/projects/sci-fi-pistol/render-3.webp"
+        ],
+        "breakdown": {
+            "wireframe": "assets/images/projects/sci-fi-pistol/wireframe.webp",
+            "clay": "assets/images/projects/sci-fi-pistol/clay.webp",
+            "textures": "assets/images/projects/sci-fi-pistol/materials/01-maps.webp"
+        },
+        "materials": [
+            {
+                "name": {
+                    "pl": "Materiał",
+                    "en": "Material"
+                },
+                "source": "M_Pistolet",
+                "textures": "assets/images/projects/sci-fi-pistol/materials/01-maps.webp"
+            }
+        ]
+    },
+    "sniper-rifle": {
+        "category": "props",
+        "cover": "assets/images/projects/sniper-rifle/render-2.webp",
+        "ready": true,
+        "name": {
+            "en": "Sniper Rifle – 3D Prop",
+            "pl": "Karabin snajperski – rekwizyt 3D"
+        },
+        "card": {
+            "en": "Props · PBR Texturing",
+            "pl": "Rekwizyty · Teksturowanie PBR"
+        },
+        "software": "Blender, Substance Painter",
+        "categoryLabel": {
+            "en": "Digital prop",
+            "pl": "Rekwizyt cyfrowy"
+        },
+        "triangles": "4,862",
+        "textureResolution": "6 × 2K",
+        "description": {
+            "pl": "Cyfrowy rekwizyt 3D, prezentujący modelowanie hard surface i teksturowanie PBR. Projekt skupia się na zewnętrznej sylwetce i zróżnicowaniu powierzchni. Rendery pokazują oryginalną geometrię i materiały autora, bez ingerencji w projekt.",
+            "en": "A digital 3D prop showcasing hard-surface modeling and PBR texturing. The project focuses on the exterior silhouette and surface variation. The presentation retains the artist's original geometry and materials."
+        },
+        "video": "",
+        "model": "",
+        "demoMedia": false,
+        "renders": [
+            "assets/images/projects/sniper-rifle/render-1.webp",
+            "assets/images/projects/sniper-rifle/render-2.webp",
+            "assets/images/projects/sniper-rifle/render-3.webp"
+        ],
+        "breakdown": {
+            "wireframe": "assets/images/projects/sniper-rifle/wireframe.webp",
+            "clay": "assets/images/projects/sniper-rifle/clay.webp",
+            "textures": "assets/images/projects/sniper-rifle/materials/01-maps.webp"
+        },
+        "materials": [
+            {
+                "name": {
+                    "pl": "Chrom",
+                    "en": "Chrome"
+                },
+                "source": "chrom",
+                "textures": "assets/images/projects/sniper-rifle/materials/01-maps.webp"
+            },
+            {
+                "name": {
+                    "pl": "Luneta",
+                    "en": "Optic surface"
+                },
+                "source": "Luneta",
+                "textures": "assets/images/projects/sniper-rifle/materials/02-maps.webp"
+            },
+            {
+                "name": {
+                    "pl": "Metal chropowaty",
+                    "en": "Rough metal"
+                },
+                "source": "Metal chropowaty",
+                "textures": "assets/images/projects/sniper-rifle/materials/03-maps.webp"
+            },
+            {
+                "name": {
+                    "pl": "Obudowa",
+                    "en": "Housing"
+                },
+                "source": "Obudowa",
+                "textures": "assets/images/projects/sniper-rifle/materials/04-maps.webp"
+            },
+            {
+                "name": {
+                    "pl": "Srebro",
+                    "en": "Silver"
+                },
+                "source": "Srebro luneta",
+                "textures": "assets/images/projects/sniper-rifle/materials/05-maps.webp"
+            },
+            {
+                "name": {
+                    "pl": "Szkło",
+                    "en": "Glass"
+                },
+                "source": "szkło",
+                "textures": "assets/images/projects/sniper-rifle/materials/06-maps.webp"
+            }
+        ]
+    }
+});
+
 // Zachowaj starsze podstrony w przygotowaniu i wcześniejsze adresy, bez pustych kafelków w galerii.
 Object.defineProperty(projects, "vintage-telephone", { enumerable: false });
 Object.defineProperty(projects, "detective-apartment", { enumerable: false });
