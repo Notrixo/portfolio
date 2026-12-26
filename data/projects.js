@@ -420,9 +420,9 @@ const projects = {
         "model": "",
         "demoMedia": false,
         "renders": [
-            "assets/images/projects/flying-dutchman-sword/render-1.webp?v=241225b",
-            "assets/images/projects/flying-dutchman-sword/render-2.webp?v=241225b",
-            "assets/images/projects/flying-dutchman-sword/render-3.webp?v=241225b"
+            "assets/images/projects/flying-dutchman-sword/render-1.webp?v=261226b",
+            "assets/images/projects/flying-dutchman-sword/render-2.webp?v=261226b",
+            "assets/images/projects/flying-dutchman-sword/render-3.webp?v=261226b"
         ],
         "breakdown": {
             "wireframe": "assets/images/projects/flying-dutchman-sword/wireframe.webp?v=241225b",
