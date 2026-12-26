@@ -33,9 +33,9 @@ const projects = {
             "assets/images/projects/pirate-ship/render-3.webp?v=261226d"
         ],
         "breakdown": {
-            "wireframe": "assets/images/projects/pirate-ship/wireframe.webp",
-            "clay": "assets/images/projects/pirate-ship/clay.webp",
-            "textures": "assets/images/projects/pirate-ship/materials/01-maps.webp"
+            "wireframe": "assets/images/projects/pirate-ship/wireframe.webp?v=261226warm",
+            "clay": "assets/images/projects/pirate-ship/clay.webp?v=261226warm",
+            "textures": "assets/images/projects/pirate-ship/materials/01-maps.webp?v=261226warm"
         },
         "materials": [
             {
@@ -44,7 +44,7 @@ const projects = {
                     "en": "Wood"
                 },
                 "source": "M_zwykłe drewno",
-                "textures": "assets/images/projects/pirate-ship/materials/01-maps.webp"
+                "textures": "assets/images/projects/pirate-ship/materials/01-maps.webp?v=261226warm"
             },
             {
                 "name": {
@@ -52,7 +52,7 @@ const projects = {
                     "en": "Metal"
                 },
                 "source": "M_metal",
-                "textures": "assets/images/projects/pirate-ship/materials/02-maps.webp"
+                "textures": "assets/images/projects/pirate-ship/materials/02-maps.webp?v=261226warm"
             },
             {
                 "name": {
@@ -60,7 +60,7 @@ const projects = {
                     "en": "Planks and posts"
                 },
                 "source": "M-deski słupy",
-                "textures": "assets/images/projects/pirate-ship/materials/03-maps.webp"
+                "textures": "assets/images/projects/pirate-ship/materials/03-maps.webp?v=261226warm"
             },
             {
                 "name": {
@@ -68,7 +68,7 @@ const projects = {
                     "en": "Deck planks"
                 },
                 "source": "M_deski podłogowe",
-                "textures": "assets/images/projects/pirate-ship/materials/04-maps.webp"
+                "textures": "assets/images/projects/pirate-ship/materials/04-maps.webp?v=261226warm"
             },
             {
                 "name": {
@@ -76,7 +76,7 @@ const projects = {
                     "en": "Lantern metal"
                 },
                 "source": "metal lampa",
-                "textures": "assets/images/projects/pirate-ship/materials/05-maps.webp"
+                "textures": "assets/images/projects/pirate-ship/materials/05-maps.webp?v=261226warm"
             },
             {
                 "name": {
@@ -84,7 +84,7 @@ const projects = {
                     "en": "Glass"
                 },
                 "source": "szkło",
-                "textures": "assets/images/projects/pirate-ship/materials/06-maps.webp"
+                "textures": "assets/images/projects/pirate-ship/materials/06-maps.webp?v=261226warm"
             },
             {
                 "name": {
@@ -92,7 +92,7 @@ const projects = {
                     "en": "Skull"
                 },
                 "source": "czaszka",
-                "textures": "assets/images/projects/pirate-ship/materials/07-maps.webp"
+                "textures": "assets/images/projects/pirate-ship/materials/07-maps.webp?v=261226warm"
             },
             {
                 "name": {
@@ -100,7 +100,7 @@ const projects = {
                     "en": "Teeth"
                 },
                 "source": "zęby",
-                "textures": "assets/images/projects/pirate-ship/materials/08-maps.webp"
+                "textures": "assets/images/projects/pirate-ship/materials/08-maps.webp?v=261226warm"
             },
             {
                 "name": {
@@ -108,7 +108,7 @@ const projects = {
                     "en": "Sails / fabric"
                 },
                 "source": "M_materiał",
-                "textures": "assets/images/projects/pirate-ship/materials/09-maps.webp"
+                "textures": "assets/images/projects/pirate-ship/materials/09-maps.webp?v=261226warm"
             },
             {
                 "name": {
@@ -116,7 +116,7 @@ const projects = {
                     "en": "Ropes"
                 },
                 "source": "M_lina",
-                "textures": "assets/images/projects/pirate-ship/materials/10-maps.webp"
+                "textures": "assets/images/projects/pirate-ship/materials/10-maps.webp?v=261226warm"
             },
             {
                 "name": {
@@ -124,7 +124,7 @@ const projects = {
                     "en": "Black wood"
                 },
                 "source": "M_Drewno CZARNE",
-                "textures": "assets/images/projects/pirate-ship/materials/11-maps.webp"
+                "textures": "assets/images/projects/pirate-ship/materials/11-maps.webp?v=261226warm"
             }
         ]
     },
@@ -161,9 +161,9 @@ const projects = {
             "assets/images/projects/magic-forest/render-3.webp?v=261226c"
         ],
         "breakdown": {
-            "wireframe": "assets/images/projects/magic-forest/wireframe.webp",
-            "clay": "assets/images/projects/magic-forest/clay.webp",
-            "textures": "assets/images/projects/magic-forest/materials/01-maps.webp"
+            "wireframe": "assets/images/projects/magic-forest/wireframe.webp?v=261226warm",
+            "clay": "assets/images/projects/magic-forest/clay.webp?v=261226warm",
+            "textures": "assets/images/projects/magic-forest/materials/01-maps.webp?v=261226warm"
         },
         "materials": [
             {
@@ -172,7 +172,7 @@ const projects = {
                     "en": "Rock"
                 },
                 "source": "M_Skała.001",
-                "textures": "assets/images/projects/magic-forest/materials/01-maps.webp"
+                "textures": "assets/images/projects/magic-forest/materials/01-maps.webp?v=261226warm"
             },
             {
                 "name": {
@@ -180,7 +180,7 @@ const projects = {
                     "en": "Leaves and branches"
                 },
                 "source": "M_Galąść.001",
-                "textures": "assets/images/projects/magic-forest/materials/02-maps.webp"
+                "textures": "assets/images/projects/magic-forest/materials/02-maps.webp?v=261226warm"
             },
             {
                 "name": {
@@ -188,7 +188,7 @@ const projects = {
                     "en": "Tree trunks"
                 },
                 "source": "M_PieńDrzewa.001",
-                "textures": "assets/images/projects/magic-forest/materials/03-maps.webp"
+                "textures": "assets/images/projects/magic-forest/materials/03-maps.webp?v=261226warm"
             },
             {
                 "name": {
@@ -196,7 +196,7 @@ const projects = {
                     "en": "Wall"
                 },
                 "source": "M_ściana.001",
-                "textures": "assets/images/projects/magic-forest/materials/04-maps.webp"
+                "textures": "assets/images/projects/magic-forest/materials/04-maps.webp?v=261226warm"
             },
             {
                 "name": {
@@ -204,7 +204,7 @@ const projects = {
                     "en": "Planks"
                 },
                 "source": "M_Deski.001",
-                "textures": "assets/images/projects/magic-forest/materials/05-maps.webp"
+                "textures": "assets/images/projects/magic-forest/materials/05-maps.webp?v=261226warm"
             },
             {
                 "name": {
@@ -212,7 +212,7 @@ const projects = {
                     "en": "Roof tiles"
                 },
                 "source": "M_Dachówka.001",
-                "textures": "assets/images/projects/magic-forest/materials/06-maps.webp"
+                "textures": "assets/images/projects/magic-forest/materials/06-maps.webp?v=261226warm"
             },
             {
                 "name": {
@@ -220,7 +220,7 @@ const projects = {
                     "en": "Stairs"
                 },
                 "source": "M_Schody.001",
-                "textures": "assets/images/projects/magic-forest/materials/07-maps.webp"
+                "textures": "assets/images/projects/magic-forest/materials/07-maps.webp?v=261226warm"
             },
             {
                 "name": {
@@ -228,7 +228,7 @@ const projects = {
                     "en": "Concrete floor"
                 },
                 "source": "M_BetonowaPosadzka.001",
-                "textures": "assets/images/projects/magic-forest/materials/08-maps.webp"
+                "textures": "assets/images/projects/magic-forest/materials/08-maps.webp?v=261226warm"
             },
             {
                 "name": {
@@ -236,7 +236,7 @@ const projects = {
                     "en": "Door frame and handle"
                 },
                 "source": "F_framugaDrzwi i Nawisy oraz klamka.001",
-                "textures": "assets/images/projects/magic-forest/materials/09-maps.webp"
+                "textures": "assets/images/projects/magic-forest/materials/09-maps.webp?v=261226warm"
             },
             {
                 "name": {
@@ -244,7 +244,7 @@ const projects = {
                     "en": "Door"
                 },
                 "source": "F_Drzwi.001",
-                "textures": "assets/images/projects/magic-forest/materials/10-maps.webp"
+                "textures": "assets/images/projects/magic-forest/materials/10-maps.webp?v=261226warm"
             },
             {
                 "name": {
@@ -252,7 +252,7 @@ const projects = {
                     "en": "Deck chair frame"
                 },
                 "source": "M_obudowaLeżalpwa.001",
-                "textures": "assets/images/projects/magic-forest/materials/11-maps.webp"
+                "textures": "assets/images/projects/magic-forest/materials/11-maps.webp?v=261226warm"
             },
             {
                 "name": {
@@ -260,7 +260,7 @@ const projects = {
                     "en": "Deck chair fabric"
                 },
                 "source": "M_Materiał)Leżakowy.001",
-                "textures": "assets/images/projects/magic-forest/materials/12-maps.webp"
+                "textures": "assets/images/projects/magic-forest/materials/12-maps.webp?v=261226warm"
             },
             {
                 "name": {
@@ -268,7 +268,7 @@ const projects = {
                     "en": "Smooth wood"
                 },
                 "source": "M_Drewno_Wygładzone.001",
-                "textures": "assets/images/projects/magic-forest/materials/13-maps.webp"
+                "textures": "assets/images/projects/magic-forest/materials/13-maps.webp?v=261226warm"
             },
             {
                 "name": {
@@ -276,7 +276,7 @@ const projects = {
                     "en": "Straw"
                 },
                 "source": "M_Słoma.001",
-                "textures": "assets/images/projects/magic-forest/materials/14-maps.webp"
+                "textures": "assets/images/projects/magic-forest/materials/14-maps.webp?v=261226warm"
             },
             {
                 "name": {
@@ -284,7 +284,7 @@ const projects = {
                     "en": "Water"
                 },
                 "source": "M_woda.001",
-                "textures": "assets/images/projects/magic-forest/materials/15-maps.webp"
+                "textures": "assets/images/projects/magic-forest/materials/15-maps.webp?v=261226warm"
             },
             {
                 "name": {
@@ -292,7 +292,7 @@ const projects = {
                     "en": "Soil"
                 },
                 "source": "M_Gleba.001",
-                "textures": "assets/images/projects/magic-forest/materials/16-maps.webp"
+                "textures": "assets/images/projects/magic-forest/materials/16-maps.webp?v=261226warm"
             },
             {
                 "name": {
@@ -300,7 +300,7 @@ const projects = {
                     "en": "Bridge wood"
                 },
                 "source": "M_Most Drewno.001",
-                "textures": "assets/images/projects/magic-forest/materials/17-maps.webp"
+                "textures": "assets/images/projects/magic-forest/materials/17-maps.webp?v=261226warm"
             },
             {
                 "name": {
@@ -308,7 +308,7 @@ const projects = {
                     "en": "Bridge stone"
                 },
                 "source": "M_Most Kamień.001",
-                "textures": "assets/images/projects/magic-forest/materials/18-maps.webp"
+                "textures": "assets/images/projects/magic-forest/materials/18-maps.webp?v=261226warm"
             },
             {
                 "name": {
@@ -316,7 +316,7 @@ const projects = {
                     "en": "Silver metal"
                 },
                 "source": "M_Metal(srebro).001",
-                "textures": "assets/images/projects/magic-forest/materials/19-maps.webp"
+                "textures": "assets/images/projects/magic-forest/materials/19-maps.webp?v=261226warm"
             },
             {
                 "name": {
@@ -324,7 +324,7 @@ const projects = {
                     "en": "Glass"
                 },
                 "source": "M_Szkło.001",
-                "textures": "assets/images/projects/magic-forest/materials/20-maps.webp"
+                "textures": "assets/images/projects/magic-forest/materials/20-maps.webp?v=261226warm"
             }
         ]
     },
@@ -363,7 +363,7 @@ const projects = {
         "breakdown": {
             "wireframe": "assets/images/projects/carriage/wireframe.webp?v=261226a",
             "clay": "assets/images/projects/carriage/clay.webp?v=261226a",
-            "textures": "assets/images/projects/carriage/materials/01-maps.webp"
+            "textures": "assets/images/projects/carriage/materials/01-maps.webp?v=261226warm"
         },
         "materials": [
             {
@@ -372,7 +372,7 @@ const projects = {
                     "en": "Cabin"
                 },
                 "source": "M_Karoca",
-                "textures": "assets/images/projects/carriage/materials/01-maps.webp"
+                "textures": "assets/images/projects/carriage/materials/01-maps.webp?v=261226warm"
             },
             {
                 "name": {
@@ -380,7 +380,7 @@ const projects = {
                     "en": "Metal"
                 },
                 "source": "M_metal",
-                "textures": "assets/images/projects/carriage/materials/02-maps.webp"
+                "textures": "assets/images/projects/carriage/materials/02-maps.webp?v=261226warm"
             },
             {
                 "name": {
@@ -388,7 +388,7 @@ const projects = {
                     "en": "Wheels and accessories"
                 },
                 "source": "M_koła i dodatki",
-                "textures": "assets/images/projects/carriage/materials/03-maps.webp"
+                "textures": "assets/images/projects/carriage/materials/03-maps.webp?v=261226warm"
             }
         ]
     },
@@ -425,9 +425,9 @@ const projects = {
             "assets/images/projects/flying-dutchman-sword/render-3.webp?v=261226b"
         ],
         "breakdown": {
-            "wireframe": "assets/images/projects/flying-dutchman-sword/wireframe.webp?v=241225b",
-            "clay": "assets/images/projects/flying-dutchman-sword/clay.webp?v=241225b",
-            "textures": "assets/images/projects/flying-dutchman-sword/materials/01-maps.webp"
+            "wireframe": "assets/images/projects/flying-dutchman-sword/wireframe.webp?v=261226warm",
+            "clay": "assets/images/projects/flying-dutchman-sword/clay.webp?v=261226warm",
+            "textures": "assets/images/projects/flying-dutchman-sword/materials/01-maps.webp?v=261226warm"
         },
         "materials": [
             {
@@ -436,7 +436,7 @@ const projects = {
                     "en": "Hilt"
                 },
                 "source": "M_rękojeść",
-                "textures": "assets/images/projects/flying-dutchman-sword/materials/01-maps.webp"
+                "textures": "assets/images/projects/flying-dutchman-sword/materials/01-maps.webp?v=261226warm"
             },
             {
                 "name": {
@@ -444,7 +444,7 @@ const projects = {
                     "en": "Blade"
                 },
                 "source": "M_ostrze",
-                "textures": "assets/images/projects/flying-dutchman-sword/materials/02-maps.webp"
+                "textures": "assets/images/projects/flying-dutchman-sword/materials/02-maps.webp?v=261226warm"
             },
             {
                 "name": {
@@ -452,7 +452,7 @@ const projects = {
                     "en": "Decorative gems"
                 },
                 "source": "M_kamyszki diamenty",
-                "textures": "assets/images/projects/flying-dutchman-sword/materials/03-maps.webp"
+                "textures": "assets/images/projects/flying-dutchman-sword/materials/03-maps.webp?v=261226warm"
             },
             {
                 "name": {
@@ -460,7 +460,7 @@ const projects = {
                     "en": "Skulls"
                 },
                 "source": "M_czaszki",
-                "textures": "assets/images/projects/flying-dutchman-sword/materials/04-maps.webp"
+                "textures": "assets/images/projects/flying-dutchman-sword/materials/04-maps.webp?v=261226warm"
             }
         ]
     },
@@ -514,57 +514,9 @@ const projects = {
 };
 
 Object.assign(projects, {
-    "sci-fi-pistol": {
-        "category": "props",
-        "cover": "assets/images/projects/sci-fi-pistol/render-2.webp",
-        "ready": true,
-        "name": {
-            "en": "Sci-Fi Pistol Prop",
-            "pl": "Pistolet sci-fi"
-        },
-        "card": {
-            "en": "Props · PBR Texturing",
-            "pl": "Rekwizyty · Teksturowanie PBR"
-        },
-        "software": "Blender, Substance Painter",
-        "categoryLabel": {
-            "en": "Digital prop",
-            "pl": "Rekwizyt cyfrowy"
-        },
-        "triangles": "2,248",
-        "textureResolution": "1 × 2K",
-        "description": {
-            "pl": "Stylizowany rekwizyt science fiction wykonany na zajęcia grafiki 3D. Projekt łączy prostą, czytelną sylwetkę z kontrastem jasnych i ciemnych powierzchni oraz detalami uzyskanymi w teksturach PBR. Prezentacja pokazuje oryginalną pracę z kilku stron i jej cyfrową siatkę.",
-            "en": "A stylized science-fiction prop created for a 3D graphics class. The project combines a clear silhouette with contrasting light and dark surfaces and details authored through PBR textures. The presentation shows the original digital artwork from several angles and its exterior mesh."
-        },
-        "video": "assets/videos/sci-fi-pistol/turntable.mp4?v=261226j",
-        "imageSpin": true,
-        "model": "",
-        "demoMedia": false,
-        "renders": [
-            "assets/images/projects/sci-fi-pistol/render-1.webp",
-            "assets/images/projects/sci-fi-pistol/render-2.webp",
-            "assets/images/projects/sci-fi-pistol/render-3.webp"
-        ],
-        "breakdown": {
-            "wireframe": "assets/images/projects/sci-fi-pistol/wireframe.webp",
-            "clay": "assets/images/projects/sci-fi-pistol/clay.webp",
-            "textures": "assets/images/projects/sci-fi-pistol/materials/01-maps.webp"
-        },
-        "materials": [
-            {
-                "name": {
-                    "pl": "Materiał",
-                    "en": "Material"
-                },
-                "source": "M_Pistolet",
-                "textures": "assets/images/projects/sci-fi-pistol/materials/01-maps.webp"
-            }
-        ]
-    },
     "sniper-rifle": {
         "category": "props",
-        "cover": "assets/images/projects/sniper-rifle/render-2.webp",
+        "cover": "assets/images/projects/sniper-rifle/cover.webp?v=261226warm",
         "ready": true,
         "name": {
             "en": "Sniper Rifle – 3D Prop",
@@ -597,7 +549,7 @@ Object.assign(projects, {
         "breakdown": {
             "wireframe": "assets/images/projects/sniper-rifle/wireframe.webp",
             "clay": "assets/images/projects/sniper-rifle/clay.webp",
-            "textures": "assets/images/projects/sniper-rifle/materials/01-maps.webp"
+            "textures": "assets/images/projects/sniper-rifle/materials/01-maps.webp?v=261226warm"
         },
         "materials": [
             {
@@ -606,7 +558,7 @@ Object.assign(projects, {
                     "en": "Chrome"
                 },
                 "source": "chrom",
-                "textures": "assets/images/projects/sniper-rifle/materials/01-maps.webp"
+                "textures": "assets/images/projects/sniper-rifle/materials/01-maps.webp?v=261226warm"
             },
             {
                 "name": {
@@ -614,7 +566,7 @@ Object.assign(projects, {
                     "en": "Optic surface"
                 },
                 "source": "Luneta",
-                "textures": "assets/images/projects/sniper-rifle/materials/02-maps.webp"
+                "textures": "assets/images/projects/sniper-rifle/materials/02-maps.webp?v=261226warm"
             },
             {
                 "name": {
@@ -622,7 +574,7 @@ Object.assign(projects, {
                     "en": "Rough metal"
                 },
                 "source": "Metal chropowaty",
-                "textures": "assets/images/projects/sniper-rifle/materials/03-maps.webp"
+                "textures": "assets/images/projects/sniper-rifle/materials/03-maps.webp?v=261226warm"
             },
             {
                 "name": {
@@ -630,7 +582,7 @@ Object.assign(projects, {
                     "en": "Housing"
                 },
                 "source": "Obudowa",
-                "textures": "assets/images/projects/sniper-rifle/materials/04-maps.webp"
+                "textures": "assets/images/projects/sniper-rifle/materials/04-maps.webp?v=261226warm"
             },
             {
                 "name": {
@@ -638,7 +590,7 @@ Object.assign(projects, {
                     "en": "Silver"
                 },
                 "source": "Srebro luneta",
-                "textures": "assets/images/projects/sniper-rifle/materials/05-maps.webp"
+                "textures": "assets/images/projects/sniper-rifle/materials/05-maps.webp?v=261226warm"
             },
             {
                 "name": {
@@ -646,7 +598,7 @@ Object.assign(projects, {
                     "en": "Glass"
                 },
                 "source": "szkło",
-                "textures": "assets/images/projects/sniper-rifle/materials/06-maps.webp"
+                "textures": "assets/images/projects/sniper-rifle/materials/06-maps.webp?v=261226warm"
             }
         ]
     }

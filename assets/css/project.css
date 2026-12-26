@@ -613,3 +613,8 @@ model-viewer {
 .breakdown-card--textures {grid-column:1 / -1;}
 .breakdown-card--textures .gallery-image {aspect-ratio:16 / 9;max-height:650px;}
 @media (max-width: 700px) { .breakdown-card--textures .gallery-image {aspect-ratio:4 / 3;} }
+
+/* Warm graphite technical presentation, distinct from artwork itself. */
+.breakdown-card { background:#171513; border-color:rgba(207,164,120,.18); }
+.breakdown-card .gallery-image { background:#201d1a; }
+.material-select,.material-select option { background:#25211e; }
