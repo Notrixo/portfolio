@@ -117,6 +117,72 @@
             a.rel = 'noopener noreferrer';
             a.style.cssText = 'display:block;margin-top:8px;color:var(--accent);';
             hint.append(help, a);
+        } else if (d.video && d.imageSpin) {
+            // An interactive photographic turntable, not a downloadable geometric model.
+            const group = viewer.closest('section');
+            text($('h2 span:first-child', group), {en:'Interactive',pl:'Interaktywny'});
+            text($('h2 span:last-child', group), {en:'360° turntable',pl:'obrót 360°'});
+            text($('.viewer-title span', viewer), {en:'Rendered turntable',pl:'Podgląd renderowany'});
+            const spin = node('video', 'rendered-spin');
+            spin.src = d.video;
+            spin.poster = d.renders?.[0] || d.cover || '';
+            spin.preload = 'metadata';
+            spin.muted = true;
+            spin.playsInline = true;
+            spin.loop = true;
+            spin.disablePictureInPicture = true;
+            spin.setAttribute('aria-label', name + ' — 360°');
+            spin.style.cssText = 'display:block;width:100%;aspect-ratio:16/9;object-fit:contain;background:#171717;cursor:grab;touch-action:pan-y;';
+            $('#project-model').replaceWith(spin);
+            const controls = $('.viewer-controls', viewer);
+            controls.replaceChildren();
+            controls.style.cssText = 'display:flex;align-items:center;gap:12px;flex-wrap:wrap;';
+            const slider = node('input');
+            slider.type = 'range'; slider.min = '0'; slider.max = '249'; slider.step = '1'; slider.value = '0';
+            slider.setAttribute('aria-label', '360°');
+            slider.style.cssText = 'flex:1;min-width:120px;accent-color:var(--accent);';
+            const angle = node('output');
+            angle.textContent = '0°';
+            angle.style.cssText = 'min-width:44px;text-align:right;font-variant-numeric:tabular-nums;';
+            const play = node('button');
+            play.type = 'button'; play.textContent = '▶'; play.setAttribute('aria-label','Play / Pause');
+            const reset = node('button');
+            reset.type = 'button'; reset.textContent = '↺'; reset.setAttribute('aria-label','Reset');
+            controls.append(play, slider, angle, reset);
+            const show = frame => { slider.value = String(frame); angle.textContent = Math.round(frame * 360 / 250) + '°'; };
+            let wanted = 0, pending = false;
+            const seek = frame => {
+                wanted = ((Math.round(frame) % 250) + 250) % 250;
+                show(wanted);
+                if (spin.readyState >= 1 && !pending) {
+                    pending = true;
+                    requestAnimationFrame(() => { pending = false; spin.currentTime = wanted / 30; });
+                }
+            };
+            slider.addEventListener('input', () => { spin.pause(); seek(Number(slider.value)); });
+            play.addEventListener('click', () => { if (spin.paused) spin.play().catch(() => {}); else spin.pause(); });
+            reset.addEventListener('click', () => { spin.pause(); seek(0); });
+            spin.addEventListener('play', () => { play.textContent = 'Ⅱ'; });
+            spin.addEventListener('pause', () => { play.textContent = '▶'; });
+            spin.addEventListener('timeupdate', () => { if (!spin.paused) show(Math.min(249, Math.floor(spin.currentTime * 30))); });
+            spin.addEventListener('loadedmetadata', () => seek(wanted));
+            let drag = null;
+            spin.addEventListener('pointerdown', e => {
+                if (e.button !== 0 || !e.isPrimary) return;
+                spin.pause();
+                drag = {id:e.pointerId,x:e.clientX,frame:Number(slider.value)};
+                spin.setPointerCapture(e.pointerId);
+                spin.style.cursor = 'grabbing';
+            });
+            spin.addEventListener('pointermove', e => {
+                if (!drag || drag.id !== e.pointerId) return;
+                seek(drag.frame + (e.clientX - drag.x) * 250 / Math.max(1,spin.clientWidth));
+            });
+            const end = e => { if (drag && drag.id === e.pointerId) { drag = null; spin.style.cursor = 'grab'; } };
+            spin.addEventListener('pointerup', end);
+            spin.addEventListener('pointercancel', end);
+            spin.addEventListener('lostpointercapture', end);
+            text($('.viewer-hint',viewer), {en:'Drag or use the slider to rotate · 250 rendered images, not a live 3D model',pl:'Przeciągnij lub użyj suwaka · 250 renderowanych klatek, nie jest to podgląd modelu 3D na żywo'});
         } else if (d.model) {
             $('#project-model').setAttribute('src', d.model);
         } else {

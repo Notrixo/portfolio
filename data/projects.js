@@ -537,7 +537,8 @@ Object.assign(projects, {
             "pl": "Stylizowany rekwizyt science fiction wykonany na zajęcia grafiki 3D. Projekt łączy prostą, czytelną sylwetkę z kontrastem jasnych i ciemnych powierzchni oraz detalami uzyskanymi w teksturach PBR. Prezentacja pokazuje oryginalną pracę z kilku stron i jej cyfrową siatkę.",
             "en": "A stylized science-fiction prop created for a 3D graphics class. The project combines a clear silhouette with contrasting light and dark surfaces and details authored through PBR textures. The presentation shows the original digital artwork from several angles and its exterior mesh."
         },
-        "video": "",
+        "video": "assets/videos/sci-fi-pistol/turntable.mp4?v=261226j",
+        "imageSpin": true,
         "model": "",
         "demoMedia": false,
         "renders": [
