@@ -28,9 +28,9 @@ const projects = {
         "model": "",
         "demoMedia": false,
         "renders": [
-            "assets/images/projects/pirate-ship/render-1.webp",
-            "assets/images/projects/pirate-ship/render-2.webp",
-            "assets/images/projects/pirate-ship/render-3.webp"
+            "assets/images/projects/pirate-ship/render-1.webp?v=261226d",
+            "assets/images/projects/pirate-ship/render-2.webp?v=261226d",
+            "assets/images/projects/pirate-ship/render-3.webp?v=261226d"
         ],
         "breakdown": {
             "wireframe": "assets/images/projects/pirate-ship/wireframe.webp",
