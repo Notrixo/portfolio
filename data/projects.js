@@ -152,7 +152,7 @@ const projects = {
             "en": "A stylized fantasy diorama created for a 3D graphics class. The vertically layered scene combines a rocky hillside, a small cottage, a waterfall, a bridge and colored forest vegetation. The presentation includes full-diorama compositions and a player-height view from the bridge. The original geometry, UV maps, material sets and colored lighting have been preserved.",
             "pl": "Stylizowana diorama fantasy przygotowana na zajęcia grafiki 3D. Piętrowa kompozycja łączy skaliste zbocze, domek, wodospad, most i kolorową roślinność. Prezentacja pokazuje całą dioramę oraz widok z wysokości gracza na moście. Zachowana została oryginalna geometria, mapy UV, materiały i kolorowe oświetlenie sceny."
         },
-        "video": "assets/videos/magic-forest/turntable.mp4",
+        "video": "assets/videos/magic-forest/turntable.mp4?v=261226i",
         "model": "",
         "demoMedia": false,
         "renders": [
