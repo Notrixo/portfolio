@@ -352,7 +352,7 @@ const projects = {
             "en": "A historical horse-drawn carriage with a wooden cabin, spoked wheels and metal fittings. The asset uses three 2K PBR texture sets for the cabin, wheels and accessories, and metal parts. The presentation includes three full-model views, a 360° turntable and a technical breakdown of the original geometry and materials. Cover: a separate historical street environment rendered in Blender, using CC0 Poly Haven environment textures.",
             "pl": "Model historycznej karocy z drewnianą kabiną, kołami szprychowymi i metalowymi okuciami. Model wykorzystuje trzy zestawy tekstur PBR w rozdzielczości 2K: dla kabiny, kół i dodatków oraz elementów metalowych. Prezentacja obejmuje trzy ujęcia całego modelu, animację obrotową 360° oraz analizę oryginalnej siatki i materiałów. Okładka: osobna scena prezentacyjna historycznej ulicy wyrenderowana w Blenderze; materiały otoczenia Poly Haven (CC0)."
         },
-        "video": "assets/videos/carriage/turntable.mp4",
+        "video": "assets/videos/carriage/turntable.mp4?v=261226f",
         "model": "",
         "demoMedia": false,
         "renders": [
