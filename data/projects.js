@@ -585,7 +585,8 @@ Object.assign(projects, {
             "pl": "Cyfrowy rekwizyt 3D, prezentujący modelowanie hard surface i teksturowanie PBR. Projekt skupia się na zewnętrznej sylwetce i zróżnicowaniu powierzchni. Rendery pokazują oryginalną geometrię i materiały autora, bez ingerencji w projekt.",
             "en": "A digital 3D prop showcasing hard-surface modeling and PBR texturing. The project focuses on the exterior silhouette and surface variation. The presentation retains the artist's original geometry and materials."
         },
-        "video": "",
+        "video": "assets/videos/sniper-rifle/turntable.mp4?v=261226k",
+        "imageSpin": true,
         "model": "",
         "demoMedia": false,
         "renders": [
