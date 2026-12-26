@@ -131,7 +131,7 @@ const projects = {
     "magic-forest": {
         "sketchfab": { "uid": "100f55692c96440ba08371e6bd85eaa7", "url": "https://sketchfab.com/3d-models/magical-forest-diorama-100f55692c96440ba08371e6bd85eaa7" },
         "category": "environments",
-        "cover": "assets/images/projects/magic-forest/cover.webp?v=241225n",
+        "cover": "assets/images/projects/magic-forest/cover.webp?v=261226a",
         "ready": true,
         "name": {
             "en": "Magical Forest Diorama",
@@ -356,13 +356,13 @@ const projects = {
         "model": "",
         "demoMedia": false,
         "renders": [
-            "assets/images/projects/carriage/hero.webp",
-            "assets/images/projects/carriage/reverse.webp",
-            "assets/images/projects/carriage/side.webp"
+            "assets/images/projects/carriage/hero.webp?v=261226a",
+            "assets/images/projects/carriage/reverse.webp?v=261226a",
+            "assets/images/projects/carriage/side.webp?v=261226a"
         ],
         "breakdown": {
-            "wireframe": "assets/images/projects/carriage/wireframe.webp",
-            "clay": "assets/images/projects/carriage/clay.webp",
+            "wireframe": "assets/images/projects/carriage/wireframe.webp?v=261226a",
+            "clay": "assets/images/projects/carriage/clay.webp?v=261226a",
             "textures": "assets/images/projects/carriage/materials/01-maps.webp"
         },
         "materials": [
