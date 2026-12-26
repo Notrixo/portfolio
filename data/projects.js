@@ -24,7 +24,7 @@ const projects = {
             "en": "A detailed pirate sailing ship created during my internship. The model focuses on the hull, deck, sails and extensive rigging, with eleven authored PBR material sets and the original UV layout. It was designed for detailed visualization rather than a low-poly game asset. The cover uses the CC0 photographic HDRI The Sky Is On Fire from Poly Haven; the ship is rendered from the original 3D model.",
             "pl": "Szczegółowy model żaglowca pirackiego wykonany podczas praktyk. Projekt skupia się na budowie kadłuba, pokładu, żagli i rozbudowanego takielunku. Zastosowałem jedenaście zestawów materiałów PBR oraz oryginalnie przygotowane mapy UV. Model powstał z myślą o wizualizacji, a nie jako zoptymalizowany asset low poly do gry. Okładka wykorzystuje fotograficzne HDRI The Sky Is On Fire (Poly Haven, CC0); statek jest renderem oryginalnego modelu 3D."
         },
-        "video": "assets/videos/pirate-ship/turntable.mp4",
+        "video": "assets/videos/pirate-ship/turntable.mp4?v=261226h",
         "model": "",
         "demoMedia": false,
         "renders": [
