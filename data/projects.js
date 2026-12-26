@@ -156,9 +156,9 @@ const projects = {
         "model": "",
         "demoMedia": false,
         "renders": [
-            "assets/images/projects/magic-forest/render-1.webp?v=241225n",
-            "assets/images/projects/magic-forest/render-2.webp?v=241225n",
-            "assets/images/projects/magic-forest/render-3.webp?v=241225n"
+            "assets/images/projects/magic-forest/render-1.webp?v=261226c",
+            "assets/images/projects/magic-forest/render-2.webp?v=261226c",
+            "assets/images/projects/magic-forest/render-3.webp?v=261226c"
         ],
         "breakdown": {
             "wireframe": "assets/images/projects/magic-forest/wireframe.webp",
