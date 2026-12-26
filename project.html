@@ -7,7 +7,7 @@
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>Portfolio</title>
 <link href="assets/css/style.css" rel="stylesheet"/>
-<link href="assets/css/project.css?v=241225b" rel="stylesheet"/>
+<link href="assets/css/project.css?v=261226layout" rel="stylesheet"/>
 <link href="assets/css/reveal.css" rel="stylesheet"/>
 <script src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.4.0/model-viewer.min.js" type="module">
 </script>
@@ -17,18 +17,9 @@
 <body class="project-page">
 <!-- MENU PODSTRONY -->
 <div data-component="nav"></div>
-<!-- ANIMACJA OBROTU MODELU -->
+<!-- GŁÓWNA GRAFIKA PROJEKTU — identyczna jak na kafelku portfolio -->
 <header class="project-hero">
-<video id="turntable-video" loop="" muted="" playsinline="">
-<source type="video/mp4"/>
-</video>
-<div class="project-video-label">
-<i data-lucide="rotate-3d"></i>
-<span data-i18n="projectTurntableLabel">360° Turntable Animation</span>
-</div>
-<button aria-label="Pause animation" class="video-toggle" id="video-toggle">
-<i data-lucide="pause"></i>
-</button>
+<img id="project-cover" alt="" decoding="async" fetchpriority="high"/>
 </header>
 <main class="project-container">
 <!-- 01 INFORMACJE O PROJEKCIE -->
@@ -65,18 +56,31 @@
 <h2><span data-i18n="renderTitle">Render</span> <span data-i18n="renderAccent">Gallery</span></h2>
 <div class="render-gallery"></div>
 </section>
-<!-- 03 TECHNICAL BREAKDOWN -->
+<!-- 03 ANIMACJA OBROTU MODELU -->
+<section class="project-section" id="turntable-section">
+<p class="project-label" data-i18n="projectTurntableSection">03 / ANIMATION</p>
+<h2 id="turntable-heading" data-i18n="projectTurntableLabel">360° Turntable Animation</h2>
+<div class="project-turntable">
+<video id="turntable-video" loop="" muted="" playsinline="" preload="metadata" aria-labelledby="turntable-heading">
+<source type="video/mp4"/>
+</video>
+<button type="button" aria-label="Play animation" class="video-toggle" id="video-toggle">
+<i data-lucide="play"></i>
+</button>
+</div>
+</section>
+<!-- 04 TECHNICAL BREAKDOWN -->
 <section class="project-section">
 <p class="project-label" data-i18n="projectBehindModel">
-                03 / BEHIND THE MODEL
+                04 / BEHIND THE MODEL
             </p>
 <h2><span data-i18n="breakdownTitle">Technical</span> <span data-i18n="breakdownAccent">Breakdown</span></h2>
 <div class="breakdown-grid"></div>
 </section>
-<!-- 04 INTERAKTYWNY MODEL -->
+<!-- 05 INTERAKTYWNY MODEL -->
 <section class="project-section">
 <p class="project-label" data-i18n="projectExploreModel">
-                04 / EXPLORE THE MODEL
+                05 / EXPLORE THE MODEL
             </p>
 <h2><span data-i18n="viewerTitle">Interactive</span> <span data-i18n="viewerAccent">3D Viewer</span></h2>
 <div class="model-viewer-container" id="model-container">
@@ -127,12 +131,12 @@
 </dialog>
 <!-- SKRYPTY -->
 <script src="data/translations.js"></script>
-<script src="data/project-translations.js"></script>
+<script src="data/project-translations.js?v=261226layout"></script>
 <script src="data/game-translations.js"></script>
 <script src="data/projects.js?v=261225skfb"></script>
 <script src="data/games.js"></script>
 <script src="assets/js/shared.js"></script>
-<script src="assets/js/catalog.js?v=261225skfb"></script>
+<script src="assets/js/catalog.js?v=261226layout"></script>
 <script src="assets/js/media.js"></script>
 <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
 <script>
@@ -141,7 +145,7 @@
         }
     </script>
 <script src="assets/js/language.js"></script>
-<script src="assets/js/project.js"></script>
+<script src="assets/js/project.js?v=261226layout"></script>
 <script src="assets/js/reveal.js"></script>
 </body>
 </html>

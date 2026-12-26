@@ -4,10 +4,11 @@
 const video = document.getElementById("turntable-video");
 const videoToggle = document.getElementById("video-toggle");
 
-if (video && videoToggle) {
+if (video && videoToggle && !video.closest('section')?.hidden) {
     const reduced = matchMedia('(prefers-reduced-motion: reduce)');
     let wantsPlayback = !reduced.matches;
-    let visible = true;
+    // Animation is below the gallery; wait until actually visible.
+    let visible = false;
     video.autoplay = false;
     video.preload = 'metadata';
 

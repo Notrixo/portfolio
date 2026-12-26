@@ -41,7 +41,7 @@
 }
 
 
-/* ANIMACJA OBROTU */
+/* GŁÓWNA GRAFIKA I ANIMACJA OBROTU */
 
 .project-hero {
     position: relative;
@@ -49,11 +49,11 @@
     width: 100%;
     height: 80vh;
 
-    background: #111111;
+    background: var(--background);
     overflow: hidden;
 }
 
-.project-hero video {
+.project-hero img {
     display: block;
 
     width: 100%;
@@ -62,38 +62,26 @@
     object-fit: contain;
 }
 
-.project-hero::after {
-    content: "";
-    position: absolute;
-    inset: 0;
-
-    background: linear-gradient(
-        transparent 75%,
-        var(--background) 100%
-    );
-
-    pointer-events: none;
+.project-turntable {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background: var(--background);
+    border-radius: 12px;
+    overflow: hidden;
 }
 
-.project-video-label {
-    position: absolute;
-    bottom: 30px;
-    left: 8%;
-
-    display: flex;
-    align-items: center;
-    gap: 10px;
-
-    color: var(--accent);
-    font-size: 12px;
-
-    z-index: 2;
+.project-turntable video {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
 }
 
 .video-toggle {
     position: absolute;
-    bottom: 25px;
-    right: 8%;
+    bottom: 12px;
+    right: 12px;
 
     width: 45px;
     height: 45px;
@@ -397,10 +385,6 @@
         height: 50vh;
     }
 
-    .project-video-label {
-        font-size: 10px;
-    }
-
     .viewer-placeholder {
         min-height: 250px;
     }
@@ -598,7 +582,6 @@ model-viewer {
     .project-nav .back-link svg { flex-shrink: 0; width: 17px; }
     .project-nav .lang-btn { min-height: 36px; padding: 7px 9px; }
     .project-hero { padding-top: 76px; min-height: 300px; }
-    .project-video-label { max-width: 70%; left: 6%; }
     .project-description { font-size: 15px; line-height: 1.75; }
     .spec-card { min-width: 0; overflow-wrap: anywhere; }
     .viewer-title { min-width: 0; }

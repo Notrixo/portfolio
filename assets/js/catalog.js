@@ -73,14 +73,25 @@
         text($('.project-title'), d.name, d.nameKey);
         text($('.project-description'), d.description, d.descriptionKey);
         specs([[d.software], [d.categoryLabel, d.categoryKey], [d.triangles || '', d.triangles ? null : 'projectToBeAdded'], [d.textureResolution || '', d.textureResolution ? null : 'projectToBeAdded']]);
+        // The large still is the very same asset used by the homepage card.
+        const cover = $('#project-cover');
+        if (d.cover) {
+            cover.src = d.cover;
+            cover.alt = name;
+        } else {
+            cover.closest('header').hidden = true;
+        }
         const v = $('#turntable-video');
         if (d.video) {
-            v.poster = d.cover || '';
+            v.poster = d.renders?.[0] || d.cover || '';
             $('source', v).src = d.video;
             v.load();
+        } else {
+            $('#turntable-section').hidden = true;
+            // Keep section numbers sequential when a project has no animation.
+            text($('[data-i18n="projectBehindModel"]'), '', 'projectBehindModelNoVideo');
+            text($('[data-i18n="projectExploreModel"]'), '', 'projectExploreModelNoVideo');
         }
-        else
-            $('.project-hero').hidden = true;
         const viewer = $('#model-container');
         if (/^[0-9a-f]{32}$/.test(d.sketchfab?.uid || '')) {
             // Real model from the artist's Sketchfab profile; load it only on demand.
